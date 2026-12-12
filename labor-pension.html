@@ -431,7 +431,7 @@
             </div>
           </div>
           <div class="calc-field">
-            <label for="fundReturn">勞退專戶預期年收益率 <span class="hint">（法規保證最低 2%）</span></label>
+            <label for="fundReturn">勞退專戶預期年收益率 <span class="hint">（情境假設；法定最低保證收益以兩年定存利率為基準）</span></label>
             <div class="calc-slider-row">
               <input class="calc-slider" type="range" id="fundReturn" min="-5" max="10" step="0.1" value="4" />
               <span class="calc-slider-val" id="returnVal">4.0%</span>
@@ -533,10 +533,10 @@
       <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 14px;">
         <li style="margin-bottom:6px;"><strong>月薪</strong>：你的每月工資總額。勞退提撥的月薪上限為 NT$150,000，超過部分不計入。一般受薪階級不會觸及此上限。</li>
         <li style="margin-bottom:6px;"><strong>6%</strong>：法定最低提撥率，由雇主全額負擔。勞工可選擇額外自提 0%–6%，自提部分可全額列舉扣除所得稅。</li>
-        <li style="margin-bottom:6px;"><strong>月報酬率</strong>：年報酬率 ÷ 12。勞退基金依法享有<strong>保證收益</strong>，不低於當地銀行二年期定期存款利率（2026 年約 1.5%–1.7%）。實際收益依勞動基金運用局公告為準。</li>
+        <li style="margin-bottom:6px;"><strong>月報酬率</strong>：年報酬率 ÷ 12，只是本工具的情境假設。勞退基金法定最低保證收益以當地銀行二年期定期存款利率為基準，並非固定 2%；實際收益與保證收益依主管機關公告及核定為準。</li>
         <li><strong>總月數</strong>：提撥年數 × 12。例如提撥 30 年 ＝ 360 個月。</li>
       </ul>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 14px;"><strong>月退休金 vs 一次領</strong>：年滿 60 歲請領時，可選擇一次領出全部累積金額，或轉為按月領取「月退休金」。月退休金是將專戶金額依請領年齡對應的平均餘命及利率換算，每月固定發給。實際金額因人而異，建議使用<a href="https://edesk.bli.gov.tw" style="color:#047857;text-decoration:underline;">勞保局 e 化服務系統</a>試算。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 14px;"><strong>月退休金 vs 一次領</strong>：年滿 60 歲且勞退年資滿 15 年，可選月退休金或一次退休金；年資未滿 15 年只能請領一次退休金。官方月退休金會依年金生命表、平均餘命及利率計算；本工具的「20 年均分」只是情境估算，並非勞保局核定月退休金，實際金額請使用<a href="https://edesk.bli.gov.tw" style="color:#047857;text-decoration:underline;">勞保局 e 化服務系統</a>試算。</p>
 
       <h4 style="font-size:17px;font-weight:700;color:#074d36;margin:24px 0 10px;">🔹 公式 B：勞保老年年金（年資滿 15 年可月領）</h4>
       <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 8px;">勞保屬於社會保險，退休後按月領取老年年金。有兩種公式，勞保局<strong>自動擇優</strong>發給：</p>
@@ -807,7 +807,7 @@
     // 劳退新制
     EMPLOYER_CONTRIBUTION_RATE: 0.06,    // 雇主强制提缴 6%
     VOLUNTARY_CONTRIBUTION_MAX: 0.06,    // 劳工自提最高 6%
-    GUARANTEED_MIN_RETURN: 0.02,         // 保证收益率不低于 2%
+    LABOR_PENSION_MIN_CLAIM_AGE: 60,     // 劳退新制一般请领年龄 60 岁
 
     // 劳保老年给付
     INSURANCE_SALARY_CAP: 45800,         // 劳保投保薪资上限 TWD 45,800（2024年）
@@ -831,10 +831,7 @@
   });
   document.getElementById('fundReturn').addEventListener('input', e => {
     const val = parseFloat(e.target.value);
-    const minPct = TAIWAN_LABOR_CONSTANTS.GUARANTEED_MIN_RETURN * 100;
-    document.getElementById('returnVal').textContent = val < minPct
-      ? minPct.toFixed(1) + '%（法規保證最低）'
-      : val.toFixed(1) + '%';
+    document.getElementById('returnVal').textContent = val.toFixed(1) + '%';
   });
 
   // 货币格式化（固定 NT$）
@@ -850,8 +847,8 @@
     const laborPensionBalance = Math.max(0, parseFloat(document.getElementById('laborPensionBalance').value) || 0);
     const voluntaryRate = Math.max(0, Math.min(0.06, parseFloat(document.getElementById('voluntaryRate').value) / 100 || 0));
     const existingYears = Math.max(0, parseInt(document.getElementById('existingYears').value) || 0);
-    // 劳退法规保证最低收益率 2%，滑块值低于 2% 时强制以 2% 计算
-    const pensionFundReturn = Math.max(parseFloat(document.getElementById('fundReturn').value) / 100, TAIWAN_LABOR_CONSTANTS.GUARANTEED_MIN_RETURN);
+    // 收益率是情境假设；法定最低保证收益按当地银行两年定期存款利率计算，并非固定 2%
+    const pensionFundReturn = parseFloat(document.getElementById('fundReturn').value) / 100;
     // 劳保投保薪资上限 45800
     const avgSalary = Math.min(parseFloat(document.getElementById('avgSalary').value) || insuranceSalary, TAIWAN_LABOR_CONSTANTS.INSURANCE_SALARY_CAP);
 
@@ -903,8 +900,9 @@
     const totalPrincipal = laborPensionBalance + employerPrincipal + voluntaryPrincipal;
     const investmentReturn = laborPensionTotal - totalPrincipal;
 
-    // 退休后每月可领（按 20 年平均领取）
-    const monthlyPension = laborPensionTotal / (20 * 12);
+    // 劳退新制一般须年满 60 岁请领；20 年均分仅为本工具的情境估算，并非官方核定月退休金
+    const isLaborPensionClaimEligible = retireAge >= TAIWAN_LABOR_CONSTANTS.LABOR_PENSION_MIN_CLAIM_AGE;
+    const monthlyPension = isLaborPensionClaimEligible ? laborPensionTotal / (20 * 12) : 0;
 
     // ===== Part B：劳保老年给付（PRD 4.4.4）=====
     // 实际请领年龄：若 retireAge < 60，劳保年金最低请领年龄为 60 岁，强制以 60 岁计算
@@ -914,7 +912,7 @@
     const isBelowMinAge = retireAge < earlyClaimMin;
 
     // ��保险年资（累计到实际请领年龄）
-    const totalInsuranceYears = existingYears + (actualClaimAge - currentAge);
+    const totalInsuranceYears = existingYears + Math.max(0, (isBelowMinAge ? retireAge : actualClaimAge) - currentAge);
 
     // 公式A：平均月投保薪资 × 年��� × 1.55%
     const formulaA = avgSalary * totalInsuranceYears * TAIWAN_LABOR_CONSTANTS.PENSION_FORMULA_A_RATE;
@@ -937,7 +935,8 @@
       adjustmentFactor = 1 + deferYears * TAIWAN_LABOR_CONSTANTS.DEFERRED_CLAIM_BONUS;
       adjustmentDesc = `延後 ${deferYears} 年請領，每年 +4% → 增額 ${Math.round(deferYears * 4)}%`;
     }
-    const monthlyInsurancePension = baseInsurancePension * adjustmentFactor;
+    const isInsuranceAnnuityEligible = !isBelowMinAge && totalInsuranceYears >= 15;
+    const monthlyInsurancePension = isInsuranceAnnuityEligible ? baseInsurancePension * adjustmentFactor : 0;
 
     // ===== Part C：合计 =====
     const totalMonthlyRetirementIncome = monthlyPension + monthlyInsurancePension;
@@ -947,9 +946,15 @@
 
     // 拆分
     document.getElementById('rPension').textContent = Math.round(monthlyPension).toLocaleString('en-US');
-    document.getElementById('rPensionSub').textContent = `專戶累積 ${fmt(laborPensionTotal)} ÷ 240 月`;
+    document.getElementById('rPensionSub').textContent = isLaborPensionClaimEligible
+      ? `專戶累積 ${fmt(laborPensionTotal)} ÷ 240 月（情境估算）`
+      : `未滿 60 歲，尚未符合一般請領年齡；專戶累積 ${fmt(laborPensionTotal)}`;
     document.getElementById('rInsurance').textContent = Math.round(monthlyInsurancePension).toLocaleString('en-US');
-    document.getElementById('rInsuranceSub').textContent = `公式${formulaUsed} × ${adjustmentFactor === 1 ? '無增減' : (adjustmentFactor > 1 ? '+' : '') + Math.round((adjustmentFactor - 1) * 100) + '%'}`;
+    document.getElementById('rInsuranceSub').textContent = isBelowMinAge
+      ? '未滿 60 歲，尚未符合請領年齡'
+      : (totalInsuranceYears < 15
+        ? '保險年資未滿 15 年，僅能請領老年一次金'
+        : `公式${formulaUsed} × ${adjustmentFactor === 1 ? '無增減' : (adjustmentFactor > 1 ? '+' : '') + Math.round((adjustmentFactor - 1) * 100) + '%'}`);
 
     // 明细表格
     const detailBody = document.getElementById('detailBody');
@@ -959,10 +964,15 @@
     detailHtml += `<tr><td>　雇主 6% 提繳本金</td><td>${esc(fmt(employerPrincipal))}</td></tr>`;
     detailHtml += `<tr><td>　自提本金</td><td>${esc(fmt(voluntaryPrincipal))}</td></tr>`;
     detailHtml += `<tr><td>　投資收益</td><td>${esc(fmt(investmentReturn))}</td></tr>`;
-    detailHtml += `<tr><td>勞退月領（20 年）</td><td>${esc(fmt(monthlyPension))}</td></tr>`;
-    detailHtml += `<tr><td>勞保年金基額（公式${esc(formulaUsed)}）</td><td>${esc(fmt(baseInsurancePension))}</td></tr>`;
-    detailHtml += `<tr><td>　${esc(fmt(avgSalary))} × ${esc(totalInsuranceYears)} 年 × ${formulaUsed === 'A' ? '1.55%' : '0.775%'}${formulaUsed === 'B' ? ' + 3,000' : ''}</td><td>${esc(fmt(baseInsurancePension))}</td></tr>`;
-    detailHtml += `<tr><td>　請領年齡調整</td><td>${esc(adjustmentFactor === 1 ? '無增減' : (adjustmentFactor > 1 ? '+' : '') + Math.round((adjustmentFactor - 1) * 100) + '%')}</td></tr>`;
+    detailHtml += `<tr><td>勞退月領（20 年均分情境）</td><td>${esc(fmt(monthlyPension))}</td></tr>`;
+    if (isInsuranceAnnuityEligible) {
+      detailHtml += `<tr><td>勞保年金基額（公式${esc(formulaUsed)}）</td><td>${esc(fmt(baseInsurancePension))}</td></tr>`;
+      detailHtml += `<tr><td>　${esc(fmt(avgSalary))} × ${esc(totalInsuranceYears)} 年 × ${formulaUsed === 'A' ? '1.55%' : '0.775%'}${formulaUsed === 'B' ? ' + 3,000' : ''}</td><td>${esc(fmt(baseInsurancePension))}</td></tr>`;
+      detailHtml += `<tr><td>　請領年齡調整</td><td>${esc(adjustmentFactor === 1 ? '無增減' : (adjustmentFactor > 1 ? '+' : '') + Math.round((adjustmentFactor - 1) * 100) + '%')}</td></tr>`;
+    } else {
+      const reason = isBelowMinAge ? '未滿 60 歲，尚未符合請領年齡' : '年資未滿 15 年，僅能請領老年一次金';
+      detailHtml += `<tr><td>勞保年金月領資格</td><td>${esc(reason)}</td></tr>`;
+    }
     detailHtml += `<tr><td>勞保年金實領（月）</td><td>${esc(fmt(monthlyInsurancePension))}</td></tr>`;
     detailHtml += `<tr class="total"><td>退休月收入合計</td><td>${esc(fmt(totalMonthlyRetirementIncome))}</td></tr>`;
     detailBody.innerHTML = detailHtml;
@@ -985,19 +995,21 @@
 
     // 边界条件提示
     let warnings = '';
-    let note = '勞退月領 + 勞保年金合計';
+    let note = isBelowMinAge
+      ? '未達一般請領年齡，暫無可請領月收入'
+      : (totalInsuranceYears < 15 ? '勞退月領情境；勞保一次金不計入月收入' : '勞退月領情境 + 勞保年金合計');
     if (isBelowMinAge) {
-      warnings += `<div class="warning-box">⚠️ 勞保年金最低請領年齡為 60 歲。你設定的 ${esc(retireAge)} 歲尚未達請領年齡，本試算已自動以 60 歲作為勞保年金請領年齡計算（勞退專戶仍可依 ${esc(retireAge)} 歲退休提取）。實際請領時請以勞保局規定為準。</div>`;
+      warnings += `<div class="warning-box">⚠️ 勞退新制與勞保老年年金的一般請領年齡均須年滿 60 歲。你設定的 ${esc(retireAge)} 歲尚未符合資格，因此本結果不會把勞退或勞保年金計入 ${esc(retireAge)} 歲的月收入；專戶累積金額僅作資產情境參考。</div>`;
     } else if (actualClaimAge < statutoryAge) {
       warnings += `<div class="warning-box">⚠️ 提前請領減額：每提前 1 年扣減 4%，終身減額。你提前 ${esc(statutoryAge - actualClaimAge)} 年，扣減 ${esc(Math.round((statutoryAge - actualClaimAge) * 4))}%。<br/>${esc(adjustmentDesc)}</div>`;
     } else if (actualClaimAge > statutoryAge) {
       warnings += `<div class="info-box">ℹ️ 延後請領增額：每延後 1 年增給 4%，終身增額。你延後 ${esc(actualClaimAge - statutoryAge)} 年，增額 ${esc(Math.round((actualClaimAge - statutoryAge) * 4))}%。<br/>${esc(adjustmentDesc)}</div>`;
     }
-    if (totalInsuranceYears < 15) {
-      warnings += `<div class="warning-box">⚠️ 保險年資未滿 15 年，依規定僅能請領一次給付（老年一次金）而非按月年金。建議累積至少 15 年年資以領取月年金。</div>`;
+    if (!isBelowMinAge && totalInsuranceYears < 15) {
+      warnings += `<div class="warning-box">⚠️ 保險年資未滿 15 年，依規定僅能請領一次給付（老年一次金）而非按月年金；一次金不會計入本頁的退休月收入合計。</div>`;
     }
     if (voluntaryRate === 0) {
-      warnings += `<div class="info-box">ℹ️ 你未自提，建議考慮自提以增加退休準備。自提可享節稅效果，且享有不低於 2% 的保證收益。</div>`;
+      warnings += `<div class="info-box">ℹ️ 你未自提，可按個人稅務與現金流情況評估是否自提。專戶收益以實際分配為準；法定最低保證收益以當地銀行兩年定期存款利率為基準，並非固定 2%。</div>`;
     }
     document.getElementById('rNote').textContent = note;
     document.getElementById('warningArea').innerHTML = warnings;

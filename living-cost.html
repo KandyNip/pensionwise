@@ -1318,6 +1318,9 @@
     document.getElementById('curLabel').textContent = curFull;
     document.getElementById('regionSel').value = r;
     document.getElementById('navRegionLabel').textContent = label;
+    const defaultInflation = region === 'hk' ? '2.5' : '1.7';
+    document.getElementById('inflation').value = defaultInflation;
+    document.getElementById('infVal').textContent = defaultInflation + '%';
     document.querySelectorAll('.nav-region-item').forEach(el => {
       el.classList.toggle('active', el.dataset.region === r);
     });

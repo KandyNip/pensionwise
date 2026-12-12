@@ -1,6 +1,7 @@
 ---
 title: "台灣 TISA 完整教學：退休第三支柱怎麼用？節稅＋儲蓄一次搞懂"
 date: 2026-11-03
+updated: "2026-12-12"
 description: "2026年10月行政院通過TISA租稅優惠草案，每年最高2.4萬元所得扣除額。台灣個人儲蓄帳戶怎麼開、怎麼存、怎麼領最划算？跟勞退自提6%差在哪？實際案例拆解。"
 slug: taiwan-tisa-retirement-third-pillar
 coverImage: /assets/images/20261103-taiwan-tisa-cover.jpg
@@ -101,9 +102,9 @@ TISA 就是要填這個缺口。給你一個有制度、低門檻、低費用的
 | 投資標的 | 精選基金（免申購費） | 勞退基金平台 | 不限 |
 | 適合誰 | 想多存一點、要節稅 | 受薪階級優先選項 | 需要彈性的人 |
 
-我個人的看法：多數月薪 10 萬以下的受雇者，**勞退自提 6% 的「報酬率」遠高於 TISA**。為什麼？因為雇主相對提撥 6% 是確定回報，等於你每自提 1 塊錢，老闆也放 1 塊進去。這是 100% 的即期報酬。TISA 沒有這個機制。
+這裡要先拆掉一個常見誤會：**雇主法定提撥 6%，跟員工有沒有自提無關，不是「你自提 1 元、老闆再配 1 元」的配對機制。** 員工自提最多 6%，全部是員工自己的額外儲蓄，不會觸發雇主額外供款，也沒有 100% 即期報酬。
 
-所以如果你還沒自提勞退，先做那個。
+勞退自提的優勢，是可以從當年度薪資所得總額中扣除，並在個人專戶累積；TISA 則是另一套帳戶與基金機制。哪個先做，要看你的稅率、費用、流動性和投資選擇，不能再用不存在的「雇主配對」排出絕對順位。
 
 但 TISA 有兩個勞退做不到的優勢：第一，彈性。每月 1,000 元就能開始，適合收入不穩定或剛出社會的人。第二，家庭。TISA 的額度可以幫配偶和未成年子女開戶，等於一個家的退休儲蓄都能放進來。
 
@@ -222,7 +223,7 @@ TISA 在台灣退休制度中的角色很明確：**第三支柱，補充性質*
 1. 行政院 2026/10/22：行政院通過 TISA 租稅優惠草案。[Taiwan Wire Service 報導](https://taiwanwire.com/taiwan-cabinet-approves-tax-incentives-for-tisa-program/)
 2. 金管會副主委莊詠涵 2026/10/28 演辭：TISA 開戶數逾 27 萬、資產規模逾 270 億元（截至 10/15）。[Asia Asset Management 報導](https://www.asiaasset.com/pension-funds/tisa-tax-incentives-retirement-market-fsc/)
 3. 金管會／財政部：TISA 租稅優惠細節，24,000 元扣除額、60 歲免稅、30 年免稅。[Asia Asset Management](https://www.asiaasset.com/pension-funds/taiwan-tisa-tax-incentives-consensus/)
-4. 集保結算所：TISA 帳戶建置與監管，「專戶控管、長期投資、超低門檻」。[集保結算所新聞稿 2026/9/22](https://original-www.tdcc.com.tw/portal/zh/news/index)
+4. 集保結算所：TISA 帳戶設置與控管、僅接受定期定額、最低申購金額 1,000 元及不得向投資人收取申購手續費等作業規則。[TISA 級別基金銷售機構說明會資料](https://m.tdcc.com.tw/TDCCWEB/upload/4028c0b49680f3e10196d86753070088.pdf)
 5. 金管會主委彭金隆 2026/10/2 專訪：TISA 截至 8 月底開戶數逾 25 萬，AUM 逾 220 億元。[非凡新聞](https://news.ustv.com.tw/newsdetail/20261002A001015)
 6. 知新聞 2026/9/3：TISA 上路滿 1 年，用戶數 244,218 戶，累計申購金額 101.1 億元，AUM 達 210.6 億元。[知新聞](https://www.knews.com.tw/search/AUM)
 

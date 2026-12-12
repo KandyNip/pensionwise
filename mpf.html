@@ -876,12 +876,12 @@
         selfEmployedMonthly = Math.min(relevantIncome * MPF_CONSTANTS.SELF_EMPLOYED_RATE, MPF_CONSTANTS.MAX_MONTHLY_EMPLOYEE_CONTRIBUTION);
       }
     } else {
-      // 受雇人士
+      // 受雇人士：雇员低于最低有关入息水平时免供款，雇主仍须按有关入息 5% 供款
+      const relevantIncome = Math.min(monthlyIncome, MPF_CONSTANTS.MAX_RELEVANT_INCOME);
       if (monthlyIncome >= MPF_CONSTANTS.MIN_INCOME_FOR_MPF) {
-        const relevantIncome = Math.min(monthlyIncome, MPF_CONSTANTS.MAX_RELEVANT_INCOME);
         employeeMonthly = Math.min(relevantIncome * MPF_CONSTANTS.EMPLOYEE_CONTRIBUTION_RATE, MPF_CONSTANTS.MAX_MONTHLY_EMPLOYEE_CONTRIBUTION);
-        employerMonthly = Math.min(relevantIncome * MPF_CONSTANTS.EMPLOYER_CONTRIBUTION_RATE, MPF_CONSTANTS.MAX_MONTHLY_EMPLOYER_CONTRIBUTION);
       }
+      employerMonthly = Math.min(relevantIncome * MPF_CONSTANTS.EMPLOYER_CONTRIBUTION_RATE, MPF_CONSTANTS.MAX_MONTHLY_EMPLOYER_CONTRIBUTION);
     }
 
     // 总月供款
@@ -953,16 +953,20 @@
     let note = '把這個數字對照你的退休目標。';
 
     if (monthlyIncome < MPF_CONSTANTS.MIN_INCOME_FOR_MPF) {
-      warnings += `<div class="warning-box">⚠️ 你的入息低於最低有關入息水平（HKD 7,100），無需供款強積金。月供顯示 0，但仍計算現有結餘的增長。${currentBalance === 0 ? '你目前無需供款，建議考慮其他退休儲蓄方式。' : ''}</div>`;
+      warnings += isSelfEmployed
+        ? `<div class="warning-box">⚠️ 你的入息低於最低有關入息水平（HKD 7,100），自僱人士無需供款；現有結餘仍會計算投資增長。</div>`
+        : `<div class="warning-box">⚠️ 你的入息低於最低有關入息水平（HKD 7,100）：僱員本人無需供款，但僱主仍須按有關入息 5% 供款。現有結餘及僱主供款均會納入計算。</div>`;
     }
     if (fundReturnRate < 0) {
       warnings += `<div class="warning-box">⚠️ 負回報率將導致本金縮水，實際累積金額可能低於總供款額。</div>`;
     }
     if (withdrawAge < 65) {
-      warnings += `<div class="info-box">ℹ️ 提早退休提取（${esc(withdrawAge)} 歲）：年滿 60 歲且提早退休的人士，可選擇一筆過或分期提取強積金。65 歲後可自由選擇一次性、分期提取或繼續保留在計劃內投資。</div>`;
+      warnings += `<div class="info-box">ℹ️ 提早退休提取（${esc(withdrawAge)} 歲）：必須已終止所有受僱及自僱工作，並作出無意再次受僱或自僱的法定聲明，方可選擇一筆過或分期提取強積金。65 歲後可按規則提取或繼續保留在計劃內投資。</div>`;
     }
     if (currentBalance === 0 && monthlyIncome < MPF_CONSTANTS.MIN_INCOME_FOR_MPF) {
-      note = '你目前無需供款強積金，建議考慮其他退休儲蓄方式（如自願性供款或個人投資）。';
+      note = isSelfEmployed
+        ? '你目前無需供款強積金，建議考慮其他退休儲蓄方式。'
+        : '僱員本人雖無需供款，僱主仍須供款；亦可按個人情況考慮其他退休儲蓄。';
     }
     document.getElementById('rNote').textContent = note;
     document.getElementById('warningArea').innerHTML = warnings;

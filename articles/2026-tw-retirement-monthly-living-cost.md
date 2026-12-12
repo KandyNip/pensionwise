@@ -15,6 +15,7 @@ authorSurname: "Nip"
 authorTitle: "自由工作者"
 readMinutes: 12
 featured: false
+updated: "2026-12-12"
 ---
 
 前幾天陪我媽去菜市場，她在青菜攤前站了很久，嘴裡一直念：「一把青菜又變貴了。」
@@ -252,7 +253,7 @@ featured: false
 4. 內政部不動產資訊平台租金資訊及中央擴大租金補貼專案：https://www.gov.tw/News_Content_37_561179
 5. 衛生福利部，住宿式服務機構使用者補助（115年度最高12萬、住滿180天）：https://www.gov.tw/News_Content_26_556149
 6. 衛生福利部長期照顧司，長照服務暨收費標準（失能等級給付額度、部分負擔16%／5%／0%，臺北榮民總醫院轉載官方標準表）：https://org.vghtpe.gov.tw/ysvh/freePage/-1/494
-7. 衛生福利部長期照顧司司長祝健芳署名〈台灣長期照顧政策與展望：從長照2.0到3.0〉（長照經費926億、服務涵蓋率89.9%）：https://www.learningandaging.com/post/台灣長期照顧政策與展望：從長照2.0到3.0
+7. 衛生福利部長期照顧司，長照3.0官方政策頁（2026年經費926億、服務涵蓋率89.9%、15,051個據點）：https://1966.gov.tw/LTC/cp-6572-85008-207.html
 8. 財政部／政府公開資訊，申報114年度個人綜合所得稅懶人包（長照特別扣除額調高至18萬、基本生活費21.3萬）：https://www.gov.tw/News_Content_26_534742
 9. 勞動部勞工保險局，勞保老年給付與老年年金統計：https://www.gov.tw/News_Content_2_381583
 
