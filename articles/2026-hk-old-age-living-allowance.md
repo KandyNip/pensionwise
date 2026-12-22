@@ -145,6 +145,6 @@ featured: false
 1. 社會福利署：[長者生活津貼專頁](https://www.swd.gov.hk/oala/index.html)（修訂日期：2026年11月23日）：申請資格、常見問題、申請途徑、覆檢及離港寬限。
 2. 社會福利署：[公共福利金計劃各類津貼金額](https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssa_amt/ssa_amt_all/index.html)：2026年2月1日起長生津每月HK$4,345及高齡津貼每月HK$1,675。
 3. 社會福利署：[長者生活津貼的入息及資產限額](https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssaec/ssaec_oala/ssaec_oala_limit/)：2026年2月1日起單身／夫婦限額，以及入息、資產、物業、年金與累算退休權益定義。
-4. 社會福利署：[《公共福利金計劃申請指引》SWD675A（11/2026）](https://www.swd.gov.hk/oala/doc/2026/Online%20SWD675A_SSA%20Guidance%20Notes_Chi_(112026).pdf)：申請時間、起算日期、文件、付款方式、離港安排及申報責任。
+4. 社會福利署：[《公共福利金計劃申請指引》SWD675A（11/2026）](https://www.swd.gov.hk/oala/doc/2026/Online%20SWD675A_SSA%20Guidance%20Notes_Chi_%28112026%29.pdf)：申請時間、起算日期、文件、付款方式、離港安排及申報責任。
 
 *更新於2026年12月22日。本文只供一般資訊，唔構成社福資格保證、法律意見或個別財務建議；金額、限額及個案審批以社署最新公布與正式通知為準。如有疑問，可致電長者生活津貼查詢電話3595 0130。*
