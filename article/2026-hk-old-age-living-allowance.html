@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+// 舊版 ?slug= 參數網址立即導向正式文章頁。置於 head 最前同步執行，
+// 讓搜尋引擎在渲染初期即識別重新導向，權重歸到 /article/:slug。
+// 僅在 /article.html 觸發，不影響由本模板產生的 /article/* 正式頁。
+(function () {
+  var s = new URLSearchParams(window.location.search).get('slug');
+  if (s && window.location.pathname === '/article.html') {
+    window.location.replace('/article/' + encodeURIComponent(s));
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R7P7XLJ2B8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-R7P7XLJ2B8');
+</script>
+<meta name="robots" content="index, follow" />
+<meta name="description" content="2026長者生活津貼每月HK$4,345；單身及夫婦入息、資產限額，65歲與居港規定、自住樓、MPF、年金點計，以及申請文件、發放安排一次看清。" />
+<meta name="theme-color" content="#047857" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<title id="pageTitle">2026 香港長者生活津貼（長生津）：每月金額、資產限額、申請資格一次看清 — Pensionwise 養老智</title>
+<link rel="canonical" href="https://pensionwisetool.com/article/2026-hk-old-age-living-allowance" />
+<meta property="og:title" content="2026 香港長者生活津貼（長生津）：每月金額、資產限額、申請資格一次看清 — Pensionwise 養老智" />
+<meta property="og:description" content="2026長者生活津貼每月HK$4,345；單身及夫婦入息、資產限額，65歲與居港規定、自住樓、MPF、年金點計，以及申請文件、發放安排一次看清。" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="zh_Hant" />
+<meta property="og:image" content="https://pensionwisetool.com/assets/images/20261222-oala-cover.jpg" />
+<meta property="og:url" content="https://pensionwisetool.com/article/2026-hk-old-age-living-allowance" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 香港長者生活津貼（長生津）：每月金額、資產限額、申請資格一次看清","description":"2026長者生活津貼每月HK$4,345；單身及夫婦入息、資產限額，65歲與居港規定、自住樓、MPF、年金點計，以及申請文件、發放安排一次看清。","image":"https://pensionwisetool.com/assets/images/20261222-oala-cover.jpg","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@type":"Person","name":"Kandy Nip","url":"https://pensionwisetool.com/author/kandy-nip","image":"https://pensionwisetool.com/assets/images/author-kandy-nip.jpg","jobTitle":"自由工作者","description":"來自香港的自由工作者，因為收入不穩定而開始研究退休規劃，製作 Pensionwise 養老智的退休計算工具與相關文章。","knowsAbout":["香港強積金 MPF","台灣勞退新制","退休金缺口計算","退休生活費規劃"]},"publisher":{"@type":"Organization","name":"Pensionwise 養老智","logo":{"@type":"ImageObject","url":"https://pensionwisetool.com/favicon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pensionwisetool.com/article/2026-hk-old-age-living-allowance"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" /></noscript>
+<style>
+  :root {
+    --green-900: #053d2c;
+    --green-800: #074d36;
+    --green-700: #047857;
+    --green-600: #0c8551;
+    --green-500: #10b981;
+    --green-100: #d1fae5;
+    --green-50: #ecfdf5;
+    --ink: #0a0a0a;
+    --ink-2: #1f2937;
+    --ink-3: #4b5563;
+    --ink-4: #6b7280;
+    --ink-5: #9ca3af;
+    --line: #e5e7eb;
+    --line-soft: #f1f1ee;
+    --bg: #ffffff;
+    --bg-2: #fafaf7;
+    --bg-3: #f4f4ef;
+    --yellow: #fbbf24;
+    --shadow-xs: 0 1px 2px rgba(10,10,10,.04);
+    --shadow-sm: 0 1px 2px rgba(10,10,10,.04),0 2px 4px rgba(10,10,10,.04);
+    --shadow-md: 0 2px 4px rgba(10,10,10,.04),0 8px 16px -4px rgba(10,10,10,.08);
+    --shadow-lg: 0 4px 8px -2px rgba(10,10,10,.05),0 16px 32px -8px rgba(10,10,10,.12);
+    --shadow-green: 0 8px 24px -8px rgba(12,133,81,.35);
+    --sans: 'Manrope','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --radius-lg: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; }
+  img { display: block; max-width: 100%; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* Nav */
+  .announce { background: var(--green-900); color: #fff; font-size: 13px; text-align: center; padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+  .announce-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green-500); }
+  .announce a { color: #fff; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+  .nav-wrap { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--line-soft); }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; max-width: 1200px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 9px; }
+  .brand-logo { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: var(--green-700); }
+  .brand-logo img { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; }
+  .brand-name { font-size: 22px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); font-family: 'Manrope',sans-serif; }
+  .brand-zh { font-size: 11px; color: var(--ink-4); font-weight: 500; letter-spacing: .2em; margin-left: 2px; padding-left: 9px; border-left: 1px solid var(--line); }
+  .nav-menu { display: flex; align-items: center; gap: 4px; }
+  .nav-menu > li { list-style: none; position: relative; }
+  .nav-menu > li > a, .nav-menu > li > button { padding: 10px 14px; font-size: 15px; font-weight: 600; color: var(--ink-2); background: none; border: none; border-radius: var(--radius-sm); display: inline-flex; align-items: center; gap: 4px; transition: background .15s, color .15s; }
+  .nav-menu > li > a:hover, .nav-menu > li > button:hover { background: var(--bg-3); color: var(--ink); }
+  .nav-menu .chev { width: 14px; height: 14px; opacity: 0.6; }
+  .dropdown { position: absolute; top: calc(100% + 8px); left: 0; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-lg); padding: 8px; min-width: 260px; opacity: 0; visibility: hidden; transform: translateY(-4px); transition: all .18s ease; z-index: 100; }
+  .nav-menu > li:hover .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+  .nav-menu > li:focus-within .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+  .dropdown a { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); transition: background .12s; }
+  .dropdown a:hover { background: var(--bg-2); }
+  .dropdown .d-ico { width: 36px; height: 36px; border-radius: 9px; background: linear-gradient(135deg, var(--green-600), var(--green-800)); color: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 10px -3px rgba(12,133,81,0.35); }
+  .dropdown .d-ico svg { width: 18px; height: 18px; }
+  .dropdown .d-name { font-size: 14px; font-weight: 700; color: var(--ink); }
+  .dropdown .d-desc { font-size: 12px; color: var(--ink-4); margin-top: 2px; }
+  .nav-cta { background: var(--green-700); color: #fff; padding: 9px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; transition: background .15s; }
+  .nav-cta:hover { background: var(--green-800); }
+  .nav-toggle { display: none; }
+  .nav-drawer { display: none; }
+  @media (max-width: 980px) {
+    .nav-menu { display: none; }
+    .nav-toggle { display: flex; flex-direction: column; gap: 5px; background: none; border: none; padding: 8px; cursor: pointer; }
+    .nav-toggle span { width: 22px; height: 2px; background: var(--ink); border-radius: 2px; transition: all .2s; }
+    .nav-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.active span:nth-child(2) { opacity: 0; }
+    .nav-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .nav-drawer { display: block; position: fixed; top: 0; right: 0; width: 320px; max-width: 85vw; height: 100vh; background: #fff; box-shadow: -8px 0 32px rgba(0,0,0,0.12); z-index: 100; transform: translateX(100%); transition: transform .3s cubic-bezier(.2,.7,.2,1); overflow-y: auto; padding: 72px 20px 24px; }
+    .nav-drawer.open { transform: translateX(0); }
+    .nav-drawer-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+    .nav-drawer-overlay.show { display: block; }
+    .nav-drawer-close { position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 24px; color: var(--ink-3); cursor: pointer; }
+    .nav-drawer-section { margin-bottom: 24px; }
+    .nav-drawer-label { font-size: 12px; font-weight: 700; color: var(--ink-4); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; }
+    .nav-drawer-simple { display: block; padding: 10px 12px; font-size: 15px; font-weight: 600; color: var(--ink-2); border-radius: var(--radius-sm); transition: background .12s; }
+    .nav-drawer-simple:hover { background: var(--bg-2); }
+    .foot-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+    .foot-bot { flex-direction: column; gap: 12px; text-align: center; }
+  }
+
+  /* Article */
+  .article-hero { padding: 48px 0 32px; }
+  .article-badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--green-700); background: var(--green-50); padding: 4px 12px; border-radius: 999px; margin-bottom: 16px; }
+  .article-hero h1 { font-size: clamp(28px,4vw,40px); line-height: 1.2; letter-spacing: -.02em; font-weight: 800; color: var(--ink); margin-bottom: 16px; }
+  .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-4); }
+  .article-meta .sep { width: 3px; height: 3px; border-radius: 50%; background: var(--ink-5); }
+  .article-author { display: flex; align-items: center; gap: 8px; }
+  .article-author-av { width: 32px; height: 32px; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: linear-gradient(135deg,var(--green-600),var(--green-800)); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; text-decoration: none; }
+  .article-author-av img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+  .article-author a { color: inherit; text-decoration: none; }
+  .article-author a:hover strong { text-decoration: underline; }
+  .article-cover { margin: 0 auto 40px; max-width: 800px; border-radius: var(--radius-lg); overflow: hidden; }
+  .article-cover img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+
+  .article-body { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+  .article-body h2 { font-size: 22px; font-weight: 700; color: var(--ink); margin: 36px 0 12px; }
+  .article-body h3 { font-size: 18px; font-weight: 700; color: var(--ink-2); margin: 28px 0 10px; }
+  .article-body p { margin-bottom: 16px; color: var(--ink-2); line-height: 1.8; }
+  .article-body ul, .article-body ol { margin: 0 0 16px 24px; color: var(--ink-2); }
+  .article-body li { margin-bottom: 6px; line-height: 1.7; }
+  .article-body blockquote { border-left: 3px solid var(--green-700); padding: 12px 20px; margin: 20px 0; background: var(--bg-2); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; color: var(--ink-3); font-style: italic; }
+  .article-body strong { color: var(--ink); font-weight: 700; }
+  .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+  .article-body th, .article-body td { padding: 10px 14px; border: 1px solid var(--line); text-align: left; }
+  .article-body th { background: var(--bg-3); font-weight: 700; color: var(--ink); }
+  .article-body code { background: var(--bg-3); padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+
+  .article-loading { text-align: center; padding: 120px 24px; color: var(--ink-4); }
+  .article-error { text-align: center; padding: 120px 24px; }
+  .article-error h2 { font-size: 20px; color: var(--ink); margin-bottom: 8px; }
+  .article-error p { color: var(--ink-4); margin-bottom: 20px; }
+  .article-error a { color: var(--green-700); font-weight: 600; }
+
+  /* Footer */
+  .footer { background: var(--green-900); color: rgba(255,255,255,0.8); padding: 56px 0 24px; }
+  .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
+  .foot-brand { display: flex; align-items: center; gap: 9px; margin-bottom: 16px; }
+  .foot-brand .brand-logo { width: auto; height: auto; }
+  .foot-brand .brand-logo img { width: 56px; height: 56px; border-radius: 10px; }
+  .foot-brand .brand-name { color: #fff; }
+  .foot-brand .brand-zh { color: rgba(255,255,255,0.5); border-left-color: rgba(255,255,255,0.15); }
+  .foot-brand svg { color: var(--green-500); }
+  .footer p { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.6; max-width: 300px; }
+  .foot-social { display: flex; gap: 10px; margin-top: 16px; }
+  .foot-social a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); transition: all .15s; }
+  .foot-social a:hover { background: rgba(255,255,255,0.15); color: #fff; }
+  .foot-col h4 { font-size: 13px; font-weight: 700; color: #fff; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 14px; }
+  .foot-col ul { list-style: none; }
+  .foot-col li { margin-bottom: 8px; }
+  .foot-col a { font-size: 14px; color: rgba(255,255,255,0.6); transition: color .15s; }
+  .foot-col a:hover { color: #fff; }
+  .foot-bot { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: rgba(255,255,255,0.4); }
+  .foot-bot .legal { display: flex; gap: 16px; }
+  .foot-bot .legal a { color: rgba(255,255,255,0.4); transition: color .15s; }
+  .foot-bot .legal a:hover { color: rgba(255,255,255,0.7); }
+
+  /* mobile-footer-fix */
+  @media (max-width: 980px) {
+    .footer .foot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; margin-bottom: 32px; }
+    .footer .foot-grid > .foot-col:first-child { grid-column: 1 / -1; }
+    .footer .foot-bot { display: flex; flex-direction: column; gap: 12px; text-align: center; }
+    .footer .foot-bot .legal { flex-wrap: wrap; justify-content: center; }
+    .footer .footer p, .footer p { max-width: 100%; }
+  }
+  @media (max-width: 600px) {
+    .footer .foot-grid { grid-template-columns: 1fr; gap: 24px; }
+  }
+  @media (max-width: 400px) {
+    .nav { padding: 12px 16px; }
+    .brand { gap: 6px; }
+    .brand-logo, .brand-logo img { width: 36px; height: 36px; }
+    .brand-name { font-size: 17px; }
+    .brand-zh { display: none; }
+  }
+  @media (max-width: 700px) {
+    .article-body table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+    .article-body table th, .article-body table td { white-space: nowrap; padding: 8px 10px; }
+  }
+</style>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2396601421108638" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="announce">
+  <span class="announce-dot"></span>
+  <span>純網頁退休規劃工具，免費即用 — <a href="/#tools">開始計算</a></span>
+</div>
+
+<div class="nav-wrap">
+  <nav class="nav">
+    <a href="/" class="brand">
+      <span class="brand-logo"><img src="/assets/images/logo-pensionwise.png" alt="Pensionwise 養老智 Logo" /></span>
+      <span class="brand-name">Pensionwise</span>
+      <span class="brand-zh">養老智</span>
+    </a>
+    <ul class="nav-menu">
+      <li>
+        <a href="/#tools">計算工具 <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown">
+          <a href="/living-cost.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-3v-7H10v7H5a2 2 0 0 1-2-2v-9z" fill="#fff"/></svg></span><div><div class="d-name">生活費規劃器</div><div class="d-desc">通脹下的真實退休開銷</div></div></a>
+          <a href="/retirement-gap.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 10 10h-6a4 4 0 1 1-4-4V2z" fill="#fff"/></svg></span><div><div class="d-name">退休缺口計算器</div><div class="d-desc">算出退休那天還差多少</div></div></a>
+          <a href="/mpf.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#fff"/><text x="12" y="16" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#047857">HK$</text></svg></span><div><div class="d-name">MPF 強積金計算器</div><div class="d-desc">香港僱員專屬</div></div></a>
+          <a href="/labor-pension.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M9 4 C9 4, 12 2, 15 4 L16 7 C18 8, 19 11, 19 14 C19 18, 16 21, 12 21 C8 21, 5 18, 5 14 C5 11, 6 8, 8 7 L9 4 Z" fill="#fff"/></svg></span><div><div class="d-name">勞退勞保試算器</div><div class="d-desc">台灣勞工專屬</div></div></a>
+        </div>
+      </li>
+      <li>
+        <a href="/articles-hk.html">退休資訊 <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown">
+          <a href="/articles-hk.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H3z" fill="#fff"/><path d="M21 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="#fff"/></svg></span><div><div class="d-name">香港退休攻略</div><div class="d-desc">MPF、退休生活、規劃</div></div></a>
+          <a href="/articles-tw.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H3z" fill="#fff"/><path d="M21 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="#fff"/></svg></span><div><div class="d-name">台灣退休攻略</div><div class="d-desc">勞退、勞保、自提分析</div></div></a>
+          <a href="/articles-general.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H3z" fill="#fff"/><path d="M21 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="#fff"/></svg></span><div><div class="d-name">通用退休資訊</div><div class="d-desc">投資、心理、全球趨勢</div></div></a>
+        </div>
+      </li>
+      <li><a href="/about.html">關於我們</a></li>
+      <li><a href="/#tools" class="nav-cta">開始規劃</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</div>
+
+<div class="nav-drawer-overlay" id="navDrawerOverlay"></div>
+<div class="nav-drawer" id="navDrawer">
+  <button class="nav-drawer-close" id="navDrawerClose" aria-label="關閉選單">✕</button>
+  <div class="nav-drawer-section">
+    <div class="nav-drawer-label">計算工具</div>
+    <a href="/living-cost.html" class="nav-drawer-simple" data-close>生活費規劃器</a>
+    <a href="/retirement-gap.html" class="nav-drawer-simple" data-close>退休缺口計算器</a>
+    <a href="/mpf.html" class="nav-drawer-simple" data-close>MPF 強積金計算器</a>
+    <a href="/labor-pension.html" class="nav-drawer-simple" data-close>勞退勞保試算器</a>
+  </div>
+  <div class="nav-drawer-section">
+    <div class="nav-drawer-label">退休資訊</div>
+    <a href="/articles-hk.html" class="nav-drawer-simple" data-close>香港退休資訊</a>
+    <a href="/articles-tw.html" class="nav-drawer-simple" data-close>台灣退休資訊</a>
+    <a href="/articles-general.html" class="nav-drawer-simple" data-close>通用退休資訊</a>
+  </div>
+  <div class="nav-drawer-section">
+    <div class="nav-drawer-label">其他</div>
+    <a href="/about.html" class="nav-drawer-simple" data-close>關於我們</a>
+    <a href="/contact.html" class="nav-drawer-simple" data-close>聯絡我們</a>
+  </div>
+</div>
+
+<div id="content">
+<div class="article-hero"><div class="container"><span class="article-badge">香港 · 長者福利</span><h1>2026 香港長者生活津貼（長生津）：每月金額、資產限額、申請資格一次看清</h1><div class="article-meta"><div class="article-author"><a href="/author/kandy-nip" class="article-author-av" aria-label="作者頁"><img src="/assets/images/author-kandy-nip.jpg" alt="Kandy Nip" width="32" height="32" loading="lazy" /></a><span>by <a href="/author/kandy-nip"><strong>Kandy Nip</strong></a> · 自由工作者</span></div><span class="sep"></span><span>2026 年 12 月 22 日</span><span class="sep"></span><span>7 分鐘閱讀</span></div></div></div><div class="article-cover"><img src="/assets/images/20261222-oala-cover.jpg" alt="香港華富邨住宅樓宇與屋邨街道日常景象" /></div><div class="article-body"><p>「我夠65歲，有層自住樓，仲有少少MPF，到底攞唔攞到長生津？」呢條問題冇辦法靠一句「有樓唔計」或者「MPF一定計」答完。因為長者生活津貼睇嘅係<strong>年齡、居港資格、每月入息、資產總值，以及有冇同時領取其他津貼</strong>。</p>
+<p>先講2026年最重要嘅數字：長生津現時每月 <strong>HK$4,345</strong>；單身人士每月總入息上限 <strong>HK$10,900</strong>、資產總值上限 <strong>HK$415,000</strong>；夫婦分別係 <strong>HK$16,680</strong> 同 <strong>HK$630,000</strong>。以上金額及限額全部由 <strong>2026年2月1日起生效</strong>，資料來自社會福利署（下稱「社署」）<a href="https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssa_amt/ssa_amt_all/index.html" target="_blank" rel="noopener" style="color:#047857;">津貼金額</a>及<a href="https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssaec/ssaec_oala/ssaec_oala_limit/" target="_blank" rel="noopener" style="color:#047857;">入息與資產限額</a>官方頁。</p>
+<p><img src="/assets/images/20261222-oala-cover.jpg" alt="香港華富邨住宅樓宇與屋邨街道日常景象" loading="lazy" style="width:100%;border-radius:16px;margin:16px 0;"></p>
+<h2>一個表睇清2026金額與限額</h2>
+<table><thead><tr><th>項目</th><th>單身人士</th><th>夫婦</th><th>生效日期</th></tr></thead><tbody><tr><td>每月總入息上限</td><td><strong>HK$10,900</strong></td><td><strong>HK$16,680</strong></td><td>2026年2月1日</td></tr><tr><td>資產總值上限</td><td><strong>HK$415,000</strong></td><td><strong>HK$630,000</strong></td><td>2026年2月1日</td></tr><tr><td>合資格者每月長生津</td><td><strong>HK$4,345</strong></td><td><strong>每位符合資格者按個案審批</strong></td><td>2026年2月1日</td></tr></tbody></table>
+<p>入息同資產係兩條獨立嘅線，<strong>兩樣都唔可以超過適用限額</strong>。如果12個月都符合資格並足額領取，HK$4,345乘12個月即全年 <strong>HK$52,140</strong>；呢個只係按現行金額計算嘅全年數，唔代表任何個案一定由1月起領足12個月。</p>
+<p>「單身」包括未婚、分居、離婚或喪偶，只須申報自己嘅經濟狀況。「夫婦」包括已婚及符合社署定義嘅同居個案，須申報配偶／同居人士資料。<strong>即使另一半未夠65歲、冇申請長生津，都仍然要用夫婦經濟來源限額審查。</strong>兩夫婦可以分別提出申請，但唔可以將兩人資產拆開當兩個單身個案計。</p>
+<h2>夠65歲之外，仲要符合邊啲條件？</h2>
+<p>根據社署<a href="https://www.swd.gov.hk/oala/index.html" target="_blank" rel="noopener" style="color:#047857;">長者生活津貼專頁</a>及2026年11月版《公共福利金計劃申請指引》，申請人必須：</p>
+<ul>
+<li><strong>年滿65歲</strong>；</li>
+<li>已成為香港居民最少 <strong>7年</strong>；</li>
+<li>緊接申請日期前連續居港最少 <strong>1年</strong>；該年內離港不超過 <strong>90天</strong>，仍視為符合連續居港一年規定；</li>
+<li>領款期間繼續在香港居住；</li>
+<li>沒有同時領取高齡津貼、傷殘津貼或綜合社會保障援助（綜援）；</li>
+<li>並非受合法羈留或在懲教院所服刑；</li>
+<li>入息及資產沒有超過上述限額。</li>
+</ul>
+<p>呢度有兩組日數最易混淆：<strong>申請前連續居港一年嘅90天規則</strong>，同<strong>開始領款後每個付款年度嘅60天規則</strong>，用途完全唔同。</p>
+<p>後者係指受惠人在付款年度內在港居住不少於60天，可領取全年津貼，但該年度離港總日數不得超過305天（閏年306天）；如果在港少於60天，就只獲發在港居住期間嘅津貼。付款年度由符合資格領取津貼嘅日期起計，每12個月為一個周期，唔一定係1月1日至12月31日。</p>
+<h2>入息點計？家用、年金、安老按揭唔可以一句講晒</h2>
+<p>社署所列嘅「入息」主要包括：</p>
+<ul>
+<li>工資、每月佣金或獎金、自僱及業務收入；</li>
+<li>退休金／長俸；</li>
+<li>收租所得嘅淨收益；</li>
+<li>年金計劃發放嘅固定年金。</li>
+</ul>
+<p>以下三種常見情況就要分開睇：</p>
+<h3>1. 仔女畀家用：唔計入息，儲落嚟會變資產</h3>
+<p>家庭成員或親友嘅金錢援助，包括家用或零用錢，唔計入每月入息。不過，未使用而累積成儲蓄／現金嘅部分，會納入資產。所以「每月收到」同「戶口仲剩幾多」係兩條問題。</p>
+<h3>2. 安老按揭每月款項：合資格自住物業安排可免計入息</h3>
+<p>以自住物業作抵押嘅安老按揭計劃，以及保單逆按計劃下每月收到嘅款項，官方列明唔計入息；但未動用並累積為儲蓄／現金嘅部分，同樣會計入資產。想了解安老按揭本身嘅提取年期、費用與風險，可睇<a href="/article/2026-hkmc-reverse-mortgage-guide" target="_blank" rel="noopener" style="color:#047857;">安老按揭（逆按揭）：55 歲以上業主每月年金有幾多？申請流程逐項拆解</a>。呢個內鏈只係解釋制度，唔等於建議為咗申請津貼而借貸。</p>
+<h3>3. 固定年金：每月收入要計，保費與退保價值又係另一階段</h3>
+<p>年金計劃發放嘅固定年金會納入每月入息；如果按季、半年或一年發放，會按月平均攤分。投保保費金額獲豁免計算資產，但退出或部分退保後收到嘅款項（如有）便要計入資產。即係話，<strong>「供緊」、「每月收緊」同「退保拎返錢」係三個唔同階段</strong>，唔好將其中一條規則套晒落去。年金產品本身嘅保證期與流動性限制，可參考<a href="/article/hkmc-annuity-plan-guide" target="_blank" rel="noopener" style="color:#047857;">HKMC 年金計劃值唔值得買？保證月入幾多？一次看清</a>。</p>
+<h2>資產點計？自住樓可豁免，唔等於所有物業都唔計</h2>
+<p>社署嘅資產定義涵蓋申請人及／或其配偶／同居人士在香港、澳門、內地或海外，分別、共同或與他人共同擁有嘅相關資產，包括：</p>
+<ul>
+<li>現金、銀行儲蓄；</li>
+<li>股票、債券、基金及商業權益；</li>
+<li>累算退休權益；</li>
+<li>土地、非自住物業及非自用車位；</li>
+<li>商業／投資用途車輛及營業牌照；</li>
+<li>金條、金幣等。</li>
+</ul>
+<p>只有<strong>一項作為香港主要居所嘅住宅物業及自用車位</strong>，會視作自住物業而獲豁免計算資產；將來自用骨灰龕及符合官方定義嘅保險計劃現金價值亦有豁免安排。其他出租物業、內地或海外物業、祖屋、出租車位等，唔會因為「唔係香港自住樓」就自動消失，租金淨收益亦可能同時計入入息。</p>
+<h3>MPF係咪一定要計？</h3>
+<p>一般原則係：<strong>累算退休權益屬資產；已經提取嘅累算退休權益亦須計為資產。</strong>不過，如果申請人嘅配偶／同居人士未滿65歲，其由強制性供款及可扣稅自願性供款產生嘅累算退休權益可獲豁免計算資產，每月強制性供款亦可獲豁免計算入息。</p>
+<p>所以申報時唔好靠記憶講個大概，應準備受託人最近期發出嘅權益報表或其他有效證明文件。至於幾時可以提取、分期提取點安排，可另睇<a href="/article/2026-mpf-withdrawal-rules" target="_blank" rel="noopener" style="color:#047857;">強積金供款年限與提取規則：你要供幾多年？幾時先拎到？</a>。</p>
+<p>我最想提醒嘅係：<strong>唔好將呢四個限額當成「點樣搬錢先啱數」嘅遊戲。</strong>真正實用嘅做法，係申請前將銀行結單、MPF權益報表、年金通知同物業情況排好，逐項對照官方定義；唔肯定就直接問社署。呢個做法冇咩花巧，但比聽街坊一句「自住樓一定唔計」穩妥得多，因為對方講緊嘅可能只係佢自己嗰種物業同家庭狀況。</p>
+<h2>長生津同生果金有咩分別？到70歲唔會兩份一齊加</h2>
+<table><thead><tr><th>比較</th><th>長者生活津貼（長生津）</th><th>高齡津貼（生果金）</th></tr></thead><tbody><tr><td>年齡</td><td>65歲或以上</td><td>70歲或以上</td></tr><tr><td>經濟狀況審查</td><td>需要，入息及資產均不得超過限額</td><td>不設經濟狀況審查</td></tr><tr><td>2026年每月金額</td><td><strong>HK$4,345</strong></td><td><strong>HK$1,675</strong></td></tr><tr><td>可否同時領取</td><td><strong>唔可以</strong></td><td><strong>唔可以</strong></td></tr></tbody></table>
+<p>兩項金額同樣由2026年2月1日起生效；每月相差 <strong>HK$2,670</strong>，按12個月計相差 <strong>HK$32,040</strong>。不過，實際應該點轉領、由幾時起發放，要由社署按個案核實，唔好自行停咗其中一項先算。</p>
+<p>如果夫婦其中一方因入息或資產超限，令兩人唔符合長生津資格，但雙方已滿70歲，仍可申請無須經濟審查嘅高齡津貼。呢點同「一個攞長生津、另一個攞生果金就可以繞過夫婦審查」係兩回事。</p>
+<h2>點申請？65歲生日前一個月內已可交表</h2>
+<p>申請人可以親身或由親友協助，前往住址所屬社會保障辦事處；亦可以透過電話、傳真、電郵、<a href="https://www.sssof.swd.gov.hk/eApplySSA/Start?lang=zh_HK" target="_blank" rel="noopener" style="color:#047857;">網上表格</a>、郵遞，或由政府部門／非政府機構轉介提出申請。社署收到申請後，會按需要安排職員會見申請人核實資格。</p>
+<p>社署接受申請人在<strong>65歲生日前一個月內</strong>提交申請。喺呢個安排下，65歲生日當日會被視為申請日期，津貼由屆滿65歲並符合其他領取資格當日起計。一般個案嘅津貼則由社署收到申請日期，或符合資格日期起算，<strong>以較後者為準</strong>。</p>
+<p>遞交申請時，常見所需文件副本包括：</p>
+<ol>
+<li>申請人身份、年齡及居港證明文件，例如香港身份證、出生證明書；</li>
+<li>所有旅行證件載有個人資料嘅頁面；</li>
+<li>個人銀行帳戶證明文件，例如存摺第一頁或月結單；領款帳戶不接納聯名戶口；</li>
+<li>已婚或符合規定同居個案，須交配偶／同居人士身份證明文件。</li>
+</ol>
+<p>會面時須帶備身份證明文件及所有旅行證件正本。填報入息與資產嘅參考日，係<strong>填寫申請表格當日</strong>。資料有變或收到覆檢通知，亦要按社署要求申報；長生津個案以六年為一個覆檢周期，包括一次全面覆檢及一次郵遞覆檢。</p>
+<h2>放喺退休現金流入面，長生津應該點睇？</h2>
+<p>我會將長生津視為合資格長者嘅基本現金流之一，而唔係成個退休預算嘅代替品。原因好實際：每月HK$4,345可以幫補日常開支，但住屋、醫療、照顧需要同家庭責任，人人唔同；資格亦會受日後入息、資產及居港情況影響。</p>
+<p>與其問「長生津夠唔夠退休」，更有用嘅問題係：<strong>扣起呢筆相對穩定嘅收入之後，我每月仲有幾多開支要由MPF、儲蓄或其他收入補？</strong>你可以再用<a href="/article/2026-hk-living-cost" target="_blank" rel="noopener" style="color:#047857;">香港退休每月生活費要幾多？六大開支項目逐項拆解</a>對照自己嘅住屋同醫療預算。先確認資格，再計缺口，次序會清楚好多。</p>
+<hr/>
+<h3>相關文章</h3>
+<ul>
+<li><a href="/article/2026-hk-living-cost" target="_blank" rel="noopener" style="color:#047857;">香港退休每月生活費要幾多？六大開支項目逐項拆解</a></li>
+<li><a href="/article/2026-mpf-withdrawal-rules" target="_blank" rel="noopener" style="color:#047857;">強積金供款年限與提取規則：你要供幾多年？幾時先拎到？</a></li>
+<li><a href="/article/2026-hkmc-reverse-mortgage-guide" target="_blank" rel="noopener" style="color:#047857;">安老按揭（逆按揭）：55 歲以上業主每月年金有幾多？申請流程逐項拆解</a></li>
+<li><a href="/article/hkmc-annuity-plan-guide" target="_blank" rel="noopener" style="color:#047857;">HKMC 年金計劃值唔值得買？保證月入幾多？一次看清</a></li>
+</ul>
+<h3>資料來源</h3>
+<ol>
+<li>社會福利署：<a href="https://www.swd.gov.hk/oala/index.html" target="_blank" rel="noopener" style="color:#047857;">長者生活津貼專頁</a>（修訂日期：2026年11月23日）：申請資格、常見問題、申請途徑、覆檢及離港寬限。</li>
+<li>社會福利署：<a href="https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssa_amt/ssa_amt_all/index.html" target="_blank" rel="noopener" style="color:#047857;">公共福利金計劃各類津貼金額</a>：2026年2月1日起長生津每月HK$4,345及高齡津貼每月HK$1,675。</li>
+<li>社會福利署：<a href="https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssaec/ssaec_oala/ssaec_oala_limit/" target="_blank" rel="noopener" style="color:#047857;">長者生活津貼的入息及資產限額</a>：2026年2月1日起單身／夫婦限額，以及入息、資產、物業、年金與累算退休權益定義。</li>
+<li>社會福利署：<a href="https://www.swd.gov.hk/oala/doc/2026/Online%20SWD675A_SSA%20Guidance%20Notes_Chi_(112026" target="_blank" rel="noopener" style="color:#047857;">《公共福利金計劃申請指引》SWD675A（11/2026）</a>.pdf)：申請時間、起算日期、文件、付款方式、離港安排及申報責任。</li>
+</ol>
+<p><em>更新於2026年12月22日。本文只供一般資訊，唔構成社福資格保證、法律意見或個別財務建議；金額、限額及個案審批以社署最新公布與正式通知為準。如有疑問，可致電長者生活津貼查詢電話3595 0130。</em></p></div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-brand">
+          <span class="brand-logo"><img src="/assets/images/logo-pensionwise.png" alt="Pensionwise 養老智 Logo" /></span>
+          <span class="brand-name">Pensionwise</span>
+          <span class="brand-zh">養老智</span>
+        </div>
+        <p>Pensionwise 養老智 — 為香港與台灣打工族而做的退休規劃平台。慢慢算，慢慢存，慢慢過好日子。</p>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https://pensionwisetool.com/article.html" target="_blank" rel="noopener" aria-label="分享到 Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.378 14.192 5 15.115 5H18V0h-3.808C10.596 0 9 1.583 9 4.615V8z"/></svg></a>
+          <a href="https://twitter.com/intent/tweet?text=%E9%80%80%E4%BC%91%E6%96%87%E7%AB%A0%20Pensionwise&url=https://pensionwisetool.com/article.html" target="_blank" rel="noopener" aria-label="分享到 X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://pensionwisetool.com/article.html" target="_blank" rel="noopener" aria-label="分享到 LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>計算工具</h4>
+        <ul>
+          <li><a href="/living-cost.html">生活費規劃</a></li>
+          <li><a href="/retirement-gap.html">退休缺口</a></li>
+          <li><a href="/mpf.html">MPF 強積金</a></li>
+          <li><a href="/labor-pension.html">勞退勞保</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>退休資訊</h4>
+        <ul>
+          <li><a href="/articles-hk.html">香港退休</a></li>
+          <li><a href="/articles-tw.html">台灣退休</a></li>
+          <li><a href="/articles-general.html">通用資訊</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>關於</h4>
+        <ul>
+          <li><a href="/about.html">關於我們</a></li>
+          <li><a href="/contact.html">聯絡我們</a></li>
+          <li><a href="/editorial-policy.html">編輯政策</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>法務</h4>
+        <ul>
+          <li><a href="/privacy.html">隱私政策</a></li>
+          <li><a href="/disclaimer.html">免責聲明</a></li>
+          <li><a href="/cookie-policy.html">Cookie 政策</a></li>
+          <li><a href="/terms.html">使用條款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Pensionwise 養老智 · All rights reserved.</span>
+      <div class="legal">
+        <a href="/privacy.html">隱私</a>
+        <a href="/terms.html">條款</a>
+        <a href="/disclaimer.html">免責聲明</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// 移动端抽屉
+(function() {
+  var toggle = document.getElementById('navToggle');
+  var drawer = document.getElementById('navDrawer');
+  var overlay = document.getElementById('navDrawerOverlay');
+  var close = document.getElementById('navDrawerClose');
+  if (!toggle || !drawer || !overlay || !close) return;
+  function setOpen(open) {
+    drawer.classList.toggle('open', open);
+    overlay.classList.toggle('show', open);
+    toggle.classList.toggle('active', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  toggle.addEventListener('click', function() { setOpen(!drawer.classList.contains('open')); });
+  overlay.addEventListener('click', function() { setOpen(false); });
+  close.addEventListener('click', function() { setOpen(false); });
+  drawer.querySelectorAll('[data-close]').forEach(function(el) { el.addEventListener('click', function() { setOpen(false); }); });
+  var mq = window.matchMedia('(min-width: 981px)');
+  mq.addEventListener('change', function(e) { if (e.matches) setOpen(false); });
+})();
+
+(async function() {
+  // 舊版 ?slug= 網址一律導向靜態文章頁，避免同一內容兩個 URL 分散權重
+  var _legacySlug = new URLSearchParams(window.location.search).get('slug');
+  if (_legacySlug && window.location.pathname === '/article.html') {
+    window.location.replace('/article/' + encodeURIComponent(_legacySlug));
+    return;
+  }
+  // 預渲染頁已含靜態內容，跳過 SPA 渲染以免覆蓋
+  if (document.querySelector('#content .article-hero')) return;
+  const params = new URLSearchParams(window.location.search);
+  var slug = params.get('slug');
+  if (!slug) {
+    var m = window.location.pathname.match(/^\/article\/([^\/]+)/);
+    if (m) slug = decodeURIComponent(m[1]);
+  }
+  const contentEl = document.getElementById('content');
+
+  if (!slug) {
+    var rm0 = document.querySelector('meta[name="robots"]');
+    if (rm0) rm0.setAttribute('content', 'noindex, follow');
+    contentEl.innerHTML = '<div class="article-error"><h2>找不到文章</h2><p>請從首頁選擇一篇文章閱讀。</p><a href="/">返回首頁</a></div>';
+    return;
+  }
+
+  // Markdown renderer (tables, ordered/unordered lists, hr, headings, etc.)
+  function mdToHtml(md) {
+    if (!md) return '';
+    md = md.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+    var lines = md.split('\n');
+    var result = [];
+    var i = 0;
+    var inUl = false;
+    var inOl = false;
+    var paraBuf = [];
+
+    function flushPara() {
+      if (paraBuf.length) {
+        var text = paraBuf.join('<br/>').trim();
+        if (text) result.push('<p>' + text + '</p>');
+        paraBuf = [];
+      }
+    }
+    function closeLists() {
+      if (inUl) { result.push('</ul>'); inUl = false; }
+      if (inOl) { result.push('</ol>'); inOl = false; }
+    }
+    function parseRow(line) {
+      line = line.trim();
+      if (line.charAt(0) === '|') line = line.slice(1);
+      if (line.charAt(line.length - 1) === '|') line = line.slice(0, -1);
+      return line.split('|').map(function(c) { return c.trim(); });
+    }
+
+    while (i < lines.length) {
+      var line = lines[i];
+      var trimmed = line.trim();
+
+      // Empty line
+      if (trimmed === '') { flushPara(); closeLists(); i++; continue; }
+
+      // Table: line starts with | and next line is separator |---|---|
+      if (trimmed.charAt(0) === '|' && i + 1 < lines.length && /^\|[\s\-:|]+\|$/.test(lines[i + 1].trim())) {
+        flushPara(); closeLists();
+        var headerCells = parseRow(trimmed);
+        var bodyRows = [];
+        i += 2;
+        while (i < lines.length && lines[i].trim().charAt(0) === '|' && lines[i].trim() !== '') {
+          bodyRows.push(parseRow(lines[i].trim()));
+          i++;
+        }
+        var tableHtml = '<table><thead><tr>';
+        headerCells.forEach(function(c) { tableHtml += '<th>' + c + '</th>'; });
+        tableHtml += '</tr></thead><tbody>';
+        bodyRows.forEach(function(row) {
+          tableHtml += '<tr>';
+          row.forEach(function(c) { tableHtml += '<td>' + c + '</td>'; });
+          tableHtml += '</tr>';
+        });
+        tableHtml += '</tbody></table>';
+        result.push(tableHtml);
+        continue;
+      }
+
+      // Horizontal rule
+      if (/^(-{3,}|\*{3,}|_{3,})$/.test(trimmed)) {
+        flushPara(); closeLists();
+        result.push('<hr/>');
+        i++; continue;
+      }
+
+      // Headings
+      var hMatch = trimmed.match(/^(#{1,6})\s+(.+)$/);
+      if (hMatch) {
+        flushPara(); closeLists();
+        var level = hMatch[1].length;
+        result.push('<h' + level + '>' + hMatch[2] + '</h' + level + '>');
+        i++; continue;
+      }
+
+      // Blockquote
+      if (/^>/.test(trimmed)) {
+        flushPara(); closeLists();
+        result.push('<blockquote>' + trimmed.replace(/^>\s?/, '') + '</blockquote>');
+        i++; continue;
+      }
+
+      // Ordered list item
+      var olMatch = trimmed.match(/^(\d+)\.\s+(.+)$/);
+      if (olMatch) {
+        flushPara();
+        if (inUl) { result.push('</ul>'); inUl = false; }
+        if (!inOl) { result.push('<ol>'); inOl = true; }
+        result.push('<li>' + olMatch[2] + '</li>');
+        i++; continue;
+      }
+
+      // Unordered list item
+      var ulMatch = trimmed.match(/^[-*+]\s+(.+)$/);
+      if (ulMatch) {
+        flushPara();
+        if (inOl) { result.push('</ol>'); inOl = false; }
+        if (!inUl) { result.push('<ul>'); inUl = true; }
+        result.push('<li>' + ulMatch[1] + '</li>');
+        i++; continue;
+      }
+
+      // Regular text line
+      paraBuf.push(trimmed);
+      i++;
+    }
+
+    flushPara();
+    closeLists();
+
+    var html = result.join('\n');
+
+    // Inline formatting
+    html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
+    html = html.replace(/!\[(.+?)\]\((.+?)\)/g, '<img src="$2" alt="$1" loading="lazy" style="width:100%;border-radius:16px;margin:16px 0;">');
+    html = html.replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" target="_blank" rel="noopener" style="color:#047857;">$1</a>');
+    // 裸網址轉連結（避開已存在於 href=" / src=" 屬性內的網址）
+    html = html.replace(/(?<!=["'])https?:\/\/[^\s<"'）)]+/g, function(u){ return '<a href="' + u + '" target="_blank" rel="noopener" style="color:#047857;word-break:break-all;">' + u + '</a>'; });
+    html = html.replace(/`(.+?)`/g, '<code>$1</code>');
+
+    return html;
+  }
+
+  // XSS sanitize：移除 <script>/事件属性/javascript: 协议
+  function sanitizeHtml(html) {
+    // 移除 script 标签整段
+    html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+    // 移除 <style>...</style> 整段
+    html = html.replace(/<style[\s\S]*?<\/style>/gi, '');
+    // 移除 <iframe>/<object>/<embed> 标签
+    html = html.replace(/<\/?(iframe|object|embed)[\s\S]*?>/gi, '');
+    // 移除所有 on* 事件属性（onclick, onload, onerror 等）
+    html = html.replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+    // 移除 javascript: 协议的 href/src
+    html = html.replace(/(href|src)\s*=\s*("javascript:[^"]*"|'javascript:[^']*'|javascript:[^\s>]+)/gi, '');
+    return html;
+  }
+
+  try {
+    const res = await fetch('/articles.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    const articles = Array.isArray(data && data.articles) ? data.articles : [];
+    const article = articles.find(function(a) { return a.slug === slug; });
+
+    if (!article) {
+      var rmMiss = document.querySelector('meta[name="robots"]');
+      if (rmMiss) rmMiss.setAttribute('content', 'noindex, follow');
+      contentEl.innerHTML = '<div class="article-error"><h2>文章不存在</h2><p>該文章可能已移除或連結有誤。</p><a href="/">返回首頁</a></div>';
+      return;
+    }
+
+    // 加载文章后动态更新SEO
+    var robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta) robotsMeta.setAttribute('content', 'index, follow');
+    if (article.title) document.title = article.title + ' — Pensionwise 養老智';
+    var canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink && article.slug) canonicalLink.href = 'https://pensionwisetool.com/article/' + article.slug;
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle && article.title) ogTitle.content = article.title + ' — Pensionwise 養老智';
+    var ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && article.excerpt) ogDesc.content = article.excerpt;
+
+    // Build meta info
+    var fmtDate = function(d) {
+      if (!d) return '';
+      var dt = new Date(d);
+      if (isNaN(dt.getTime())) return '';
+      return dt.getFullYear() + ' 年 ' + (dt.getMonth()+1) + ' 月 ' + dt.getDate() + ' 日';
+    };
+
+    var html = '<div class="article-hero"><div class="container">';
+    if (article.badge) html += '<span class="article-badge">' + escHtml(article.badge) + '</span>';
+    html += '<h1>' + escHtml(article.title) + '</h1>';
+    html += '<div class="article-meta">';
+    html += '<div class="article-author"><a href="/author/kandy-nip" class="article-author-av" aria-label="作者頁"><img src="/assets/images/author-kandy-nip.jpg" alt="' + escHtml(article.authorName || 'Kandy Nip') + '" width="32" height="32" loading="lazy" /></a>';
+    html += '<span>by <a href="/author/kandy-nip"><strong>' + escHtml(article.authorName || 'Kandy Nip') + '</strong></a>';
+    if (article.authorTitle) html += ' · ' + escHtml(article.authorTitle);
+    html += '</span></div>';
+    var dateStr = fmtDate(article.publishDate);
+    if (dateStr) {
+      html += '<span class="sep"></span>';
+      html += '<span>' + dateStr + '</span>';
+    }
+    html += '<span class="sep"></span>';
+    html += '<span>' + (parseInt(article.readMinutes) || 5) + ' 分鐘閱讀</span>';
+    html += '</div></div></div>';
+
+    // Cover
+    if (article.cover) {
+      html += '<div class="article-cover"><img src="' + escHtml(article.cover) + '" alt="' + escHtml(article.coverAlt || article.title) + '" /></div>';
+    }
+
+    // Body
+    html += '<div class="article-body">';
+    if (article.content) {
+      // If content field exists (HTML), sanitize before use
+      html += sanitizeHtml(article.content);
+    } else if (article.body) {
+      // Markdown body from articles.json, render then sanitize
+      html += sanitizeHtml(mdToHtml(article.body));
+    } else {
+      html += '<p>文章內容即將更新，敬請期待。</p>';
+    }
+    html += '</div>';
+
+    contentEl.innerHTML = html;
+  } catch (err) {
+    contentEl.innerHTML = '<div class="article-error"><h2>載入失敗</h2><p>無法載入文章，請稍後再試。</p><a href="/">返回首頁</a></div>';
+    console.error('[Article]', err);
+  }
+
+  function escHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+})();
+</script>
+
+<!-- Vercel Web Analytics -->
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+
+</body>
+</html>
