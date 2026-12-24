@@ -675,7 +675,7 @@
         <div class="dropdown">
           <a href="living-cost.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-3v-7H10v7H5a2 2 0 0 1-2-2v-9z" fill="#fff"/><path d="M3 11l9-7 9 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/><rect x="14.5" y="13" width="3" height="3" rx="0.4" fill="#047857"/><rect x="6.5" y="13" width="3" height="3" rx="0.4" fill="#047857"/></svg></span><div><div class="d-name">生活費規劃器</div><div class="d-desc">通脹下的真實退休開銷</div></div></a>
           <a href="retirement-gap.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 10 10h-6a4 4 0 1 1-4-4V2z" fill="#fff" opacity="0.95"/><path d="M12 2a10 10 0 0 1 10 10h-6a4 4 0 0 0-4-4V2z" fill="#a7f3d0"/><circle cx="12" cy="12" r="3" fill="#fff"/></svg></span><div><div class="d-name">退休缺口計算器</div><div class="d-desc">算出退休那天還差多少</div></div></a>
-          <a href="mpf.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#fff"/><text x="12" y="16" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#047857">HK$</text></svg></span><div><div class="d-name">MPF 強積金計算器</div><div class="d-desc">香港僱員專屬</div></div></a>
+          <a href="mpf.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#fff"/><text x="12" y="16" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#047857">HK$</text></svg></span><div><div class="d-name">MPF 強積金計算器</div><div class="d-desc">香港僱員及自僱</div></div></a>
           <a href="labor-pension.html"><span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M9 4 C9 4, 12 2, 15 4 L16 7 C18 8, 19 11, 19 14 C19 18, 16 21, 12 21 C8 21, 5 18, 5 14 C5 11, 6 8, 8 7 L9 4 Z" fill="#fff"/><path d="M9 4 C9 4, 12 2, 15 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.6"/><rect x="11.5" y="12" width="1" height="2.2" rx="0.4" fill="#047857"/><rect x="11.5" y="15" width="1" height="1.6" rx="0.4" fill="#047857"/><circle cx="12" cy="14" r="4" stroke="#047857" stroke-width="1.2" fill="none" opacity="0.35"/></svg></span><div><div class="d-name">勞退勞保試算器</div><div class="d-desc">台灣勞工專屬</div></div></a>
         </div>
       </li>
@@ -727,7 +727,7 @@
     </a>
     <a href="mpf.html" class="nav-drawer-item" data-close>
       <span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#fff"/><text x="12" y="16" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#047857">HK$</text></svg></span>
-      <div><div>MPF 強積金計算器</div><div class="d-desc">香港僱員專屬</div></div>
+      <div><div>MPF 強積金計算器</div><div class="d-desc">香港僱員及自僱</div></div>
     </a>
     <a href="labor-pension.html" class="nav-drawer-item" data-close>
       <span class="d-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M9 4 C9 4, 12 2, 15 4 L16 7 C18 8, 19 11, 19 14 C19 18, 16 21, 12 21 C8 21, 5 18, 5 14 C5 11, 6 8, 8 7 L9 4 Z" fill="#fff"/><path d="M9 4 C9 4, 12 2, 15 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.6"/><rect x="11.5" y="12" width="1" height="2.2" rx="0.4" fill="#047857"/><rect x="11.5" y="15" width="1" height="1.6" rx="0.4" fill="#047857"/><circle cx="12" cy="14" r="4" stroke="#047857" stroke-width="1.2" fill="none" opacity="0.35"/></svg></span>
@@ -830,7 +830,7 @@
             </div>
           </div>
           <div class="calc-field">
-            <label for="lifestyle">退休後生活水平調整 <span class="hint">（80% = 降一檔，100% = 維持，120% = 醫療增）</span></label>
+            <label for="lifestyle">退休後整體生活支出調整 <span class="hint">（80% = 全部類別降至八成，100% = 維持，120% = 全部類別提高兩成）</span></label>
             <div class="calc-slider-row">
               <input class="calc-slider" type="range" id="lifestyle" min="50" max="150" step="5" value="80" />
               <span class="calc-slider-val" id="lifeVal">80%</span>
@@ -841,7 +841,7 @@
             <div class="ratio-grid" id="ratioGrid"></div>
             <div class="ratio-foot">
               <span class="ratio-sum-wrap">目前合計：<span class="ratio-sum" id="ratioSum">100</span>%</span>
-              <button type="button" class="ratio-reset" id="ratioReset">重置為預設</button>
+              <button type="button" class="ratio-reset" id="ratioReset">只重置六大類占比</button>
             </div>
             <div class="ratio-warn" id="ratioWarn">⚠ 占比合計需等於 100%，請調整後再計算。</div>
           </div>
@@ -872,7 +872,7 @@
             <div class="compare-cell-sub">通脹調整後</div>
           </div>
         </div>
-        <div class="compare-diff">每月增加 <span class="num" id="cDiff">HK$0</span> · <span id="cDiffPct">0%</span> 增幅</div>
+        <div class="compare-diff"><span id="cDiffLabel">每月差額</span> <span class="num" id="cDiff">HK$0</span> · <span id="cDiffPct">0%</span> <span id="cDiffPctLabel">差異</span></div>
 
         <div class="pie-section">
           <div class="pie-title">六大開支類別拆分（退休時月額）</div>
@@ -951,28 +951,28 @@
       <h3 style="font-size:20px;font-weight:700;color:#047857;margin:0 0 12px;">一、完整計算公式</h3>
       <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 14px;">核心公式是<strong>複利通脹折算</strong>：</p>
       <div style="background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:20px 24px;margin:0 0 14px;font-size:16px;line-height:2;">
-        <strong>退休時每月開銷 ＝ 當前月開銷 × 生活水平係數 ×（1 ＋ 通脹率）^ 距退休年數</strong>
+        <strong>單一類別退休月開銷 ＝ 當前總開銷 × 該類占比 × 生活水平係數 ×（1 ＋ 該類年增率）^ 距退休年數</strong><br/><strong>退休時每月總開銷 ＝ 六個類別退休月開銷的合計</strong>
       </div>
       <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 8px;">逐項說明：</p>
       <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 14px;">
         <li style="margin-bottom:6px;"><strong>當前月開銷</strong>：你現在每月的生活總開支（輸入值），包含住屋、飲食、交通、醫療、休閒和其他六大類別。</li>
-        <li style="margin-bottom:6px;"><strong>生活水平係數</strong>：退休後消費相對目前的調整比例。預設 80% 反映退休後通勤、外食等開支通常減少；設為 100% 表示維持目前水平；120% 以上反映醫療開支可能大增。</li>
+        <li style="margin-bottom:6px;"><strong>生活水平係數</strong>：退休後六類支出相對目前的整體調整比例。設為 80% 會把全部類別乘 0.8，100% 表示維持，120% 會把全部類別乘 1.2；它不是只調整醫療。若要改變醫療所佔比重，請另外調整醫療占比。</li>
         <li style="margin-bottom:6px;"><strong>通脹率</strong>：年化物價上漲率。公式使用複利計算——每一年物價在前一年的基礎上再漲一次。<strong>（1 ＋ 通脹率）^ 年數</strong>就是「通脹倍數」。</li>
         <li><strong>距退休年數</strong>：從目前到預計退休年齡的年數。年數越長，複利效果越顯著。</li>
       </ul>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 8px;"><strong>六大類別各自獨立計算</strong>：計算機不只用一個通脹率。每個開支類別有各自的通脹率——例如醫療健康預設年增 5%，高於整體通脹，反映醫療成本上漲通常較快。各類別分別計算後加總，得到最終退休月開銷。</p>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;"><strong>簡單範例</strong>：目前月開銷 HK$15,000、通脹率 2.5%、距退休 20 年、生活水平 100%——通脹倍數 ＝（1.025）^20 ≈ 1.6386，退休時月開銷 ≈ 15,000 × 1.6386 ≈ <strong>HK$24,579</strong>。同樣的生活，20 年後每月要多花近 HK$10,000。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 8px;"><strong>六大類別各自獨立計算</strong>：飲食、交通、休閒和其他使用你調整的一般通脹滑塊；住屋固定使用 3%、醫療固定使用 5% 的情境年增率。這兩個覆蓋值是保守壓力測試假設，不是官方預測，也不能在表單逐類修改。主結果、圓餅圖和增長曲線都按同一組六類公式計算。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;"><strong>簡單範例</strong>：目前月開銷 HK$15,000、一般通脹率 2.5%、距退休 20 年、生活水平 100%，採預設占比。住屋為 15,000 × 30% ×（1.03）<sup>20</sup> ≈ HK$8,128；醫療為 15,000 × 15% ×（1.05）<sup>20</sup> ≈ HK$5,970；其餘四類各按 2.5% 計算。六類合計約 <strong>HK$27,616</strong>，不是單一公式得出的 HK$24,579。</p>
     </div>
 
     <!-- 2. 每個預設參數的數據來源 -->
     <div style="margin-bottom:36px;">
       <h3 style="font-size:20px;font-weight:700;color:#047857;margin:0 0 12px;">二、預設參數的數據來源與年份</h3>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 16px;">計算機的預設值全部取自官方統計，以下逐一標明來源與數據年份。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0 0 16px;">參考統計與可自行調整的情境假設會分開標明；3% 住屋、5% 醫療及其他預設比例不是官方未來預測。</p>
 
       <h4 style="font-size:17px;font-weight:700;color:#074d36;margin:0 0 10px;">🔹 香港（HKD）</h4>
       <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 20px;">
-        <li style="margin-bottom:8px;"><strong>通脹率預設 1.5%</strong>：根據香港政府統計處<a href="https://www.censtatd.gov.hk/en/web_table.html?id=510-60001" style="color:#047857;text-decoration:underline;">綜合消費物價指數</a>，2025 年整體按年升幅約 1.4%，國際貨幣基金組織（IMF）2026 年 5 月預測香港 2026 年通脹率約 2.1%。本工具取 1.5% 作為中性偏保守的長期假設。<br/><span style="font-size:13px;color:#6b7280;">來源：<a href="https://www.censtatd.gov.hk/en/scode290.html" style="color:#047857;text-decoration:underline;">政府統計處消費物價指數</a>（2025 年全年 +1.4%）；<a href="https://www.imf.org/zh/news/articles/2026/05/13/mcs-05152026-hong-kong-sar-staff-concluding-statement-of-the-2026-article-iv-mission" style="color:#047857;text-decoration:underline;">IMF 2026 第四條磋商報告</a>。</span></li>
-        <li style="margin-bottom:8px;"><strong>醫療健康通脹率 5%</strong>：本工具對醫療健康類別獨立設定較高通脹率。根據統計處 CPI 分項數據，醫療服務指數近年按年升幅約 1.4%–2.4%，惟全球醫療成本趨勢增速普遍高於整體通脹 2–3 個百分點（參考國際資料）。本工具取 5% 屬偏高假設，以反映退休後醫療開支的結構性上升壓力。<br/><span style="font-size:13px;color:#6b7280;">來源：政府統計處 CPI 分項（醫療服務按年 +1.4% 至 +2.4%，2025–2026 年數據）。</span></li>
+        <li style="margin-bottom:8px;"><strong>一般通脹率預設 2.5%</strong>：根據香港政府統計處<a href="https://www.censtatd.gov.hk/en/web_table.html?id=510-60001" style="color:#047857;text-decoration:underline;">綜合消費物價指數</a>，2025 年整體按年升幅約 1.4%，國際貨幣基金組織（IMF）2026 年 5 月預測香港 2026 年通脹率約 2.1%。本工具的香港預設值與表單及地區切換一致，均為 2.5%；這只是長期情境，可自行調整。<br/><span style="font-size:13px;color:#6b7280;">來源：<a href="https://www.censtatd.gov.hk/en/scode290.html" style="color:#047857;text-decoration:underline;">政府統計處消費物價指數</a>（2025 年全年 +1.4%）；<a href="https://www.imf.org/zh/news/articles/2026/05/13/mcs-05152026-hong-kong-sar-staff-concluding-statement-of-the-2026-article-iv-mission" style="color:#047857;text-decoration:underline;">IMF 2026 第四條磋商報告</a>。</span></li>
+        <li style="margin-bottom:8px;"><strong>醫療健康情境年增率 5%</strong>：這是壓力測試假設，不是官方預測，也不是由近年 CPI 直接推定。根據統計處 CPI 分項數據，醫療服務指數近年按年升幅約 1.4%–2.4%，個人退休醫療開支也會受服務使用量、保障範圍及自費項目影響。本工具取 5% 屬偏高壓力假設，不是由上述 CPI 數據直接推定。<br/><span style="font-size:13px;color:#6b7280;">來源：政府統計處 CPI 分項（醫療服務按年 +1.4% 至 +2.4%，2025–2026 年數據）。</span></li>
         <li style="margin-bottom:8px;"><strong>六大開支分類預設佔比</strong>：取自政府統計處<a href="https://www.censtatd.gov.hk/en/page_1351.html" style="color:#047857;text-decoration:underline;">2024/25 年住戶開支統計調查</a>（2026 年 6 月 9 日發表，統計期 2024 年 10 月至 2025 年 9 月，約 7,400 個住戶）：</li>
       </ul>
       <div style="background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 20px;margin:0 0 20px;">
@@ -1006,7 +1006,7 @@
       <h4 style="font-size:17px;font-weight:700;color:#074d36;margin:0 0 10px;">🔹 台灣（TWD）</h4>
       <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 14px;">
         <li style="margin-bottom:8px;"><strong>通脹率預設 1.7%</strong>：根據行政院主計總處公布，2025 年（114 年）台灣 CPI 年增率為 1.66%，2026 年 2 月預測 2026 年為 1.68%。<strong style="color:#b45309;">惟 2026 年物價已明顯高於該預測</strong>——2026 年 1–9 月平均 CPI 年增率達 1.94%，9 月單月 2.73%。本工具仍取 1.7% 作為長期中性假設；若你處於通脹上行期，建議自行上調至 2% 以上再計算，結果會更保守。<br/><span style="font-size:13px;color:#6b7280;">來源：<a href="https://eng.dgbas.gov.tw/News_Content.aspx?n=4438&s=235721" style="color:#047857;text-decoration:underline;">主計總處 2025 全年經濟成長概估及 2026 年預測</a>（2026 年 2 月 13 日）；<a href="https://www.stat.gov.tw/" style="color:#047857;text-decoration:underline;">中華民國統計資訊網 物價指數</a>（2026 年 9 月數據）。</span></li>
-        <li style="margin-bottom:8px;"><strong>醫療健康通脹率 5%</strong>：同香港，反映醫療成本結構性上升。</li>
+        <li style="margin-bottom:8px;"><strong>醫療健康情境年增率 5%</strong>：同香港，這是壓力測試假設，不是官方預測，也不是由 CPI 分項直接推定。</li>
         <li style="margin-bottom:8px;"><strong>六大開支分類預設佔比</strong>：取自行政院主計總處<a href="https://www.stat.gov.tw/" style="color:#047857;text-decoration:underline;">113 年（2024 年）家庭收支調查</a>：</li>
       </ul>
       <div style="background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 20px;margin:0 0 20px;">
@@ -1049,12 +1049,12 @@
         <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 10px;">
           <li>目前月開銷：HK$15,000</li>
           <li>年齡 40 歲，預計 65 歲退休 → 距退休 <strong>25 年</strong></li>
-          <li>通脹率：2.0%，生活水平：80%（退休後略減）</li>
+          <li>一般通脹率：2.0%，生活水平：80%；預設占比，住屋 3%、醫療 5%</li>
         </ul>
         <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">
-          通脹倍數 ＝（1.02）<sup>25</sup> ≈ 1.6406<br/>
-          退休月開銷 ≈ 15,000 × 0.80 × 1.6406 ≈ <strong>HK$19,687</strong><br/>
-          <span style="color:#6b7280;font-size:14px;">→ 目前等效開支 HK$12,000（扣減生活水平後），但 25 年後需要近 HK$20,000 才維持同等購買力。每月增幅 HK$7,687，相當於今天的 64% 增幅。</span>
+          住屋：15,000 × 30% × 0.80 ×（1.03）<sup>25</sup> ≈ HK$7,538；醫療：15,000 × 15% × 0.80 ×（1.05）<sup>25</sup> ≈ HK$6,095<br/>
+          其餘四類按 2.0% 計算，六類合計退休月開銷 ≈ <strong>HK$24,461</strong><br/>
+          <span style="color:#6b7280;font-size:14px;">→ 今天經生活水平調整後的月開支是 HK$12,000；按六類假設推算，退休時約 HK$24,461，差額約 HK$12,461（約 104%）。</span>
         </p>
       </div>
 
@@ -1064,12 +1064,12 @@
         <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 10px;">
           <li>目前月開銷：NT$30,000</li>
           <li>年齡 50 歲，預計 65 歲退休 → 距退休 <strong>15 年</strong></li>
-          <li>通脹率：1.7%，生活水平：80%</li>
+          <li>一般通脹率：1.7%，生活水平：80%；預設占比，住屋 3%、醫療 5%</li>
         </ul>
         <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">
-          通脹倍數 ＝（1.017）<sup>15</sup> ≈ 1.2877<br/>
-          退休月開銷 ≈ 30,000 × 0.80 × 1.2877 ≈ <strong>NT$30,905</strong><br/>
-          <span style="color:#6b7280;font-size:14px;">→ 即使消費降至目前 80%，15 年後因通脹仍需要約 NT$31,000。注意：醫療類別會以 5% 獨立計算，實際醫療開支增幅更大。</span>
+          住屋：30,000 × 30% × 0.80 ×（1.03）<sup>15</sup> ≈ NT$11,217；醫療：30,000 × 15% × 0.80 ×（1.05）<sup>15</sup> ≈ NT$7,484<br/>
+          其餘四類按 1.7% 計算，六類合計退休月開銷 ≈ <strong>NT$35,699</strong><br/>
+          <span style="color:#6b7280;font-size:14px;">→ 今天經生活水平調整後的月開支是 NT$24,000；六類合計約 NT$35,699，差額約 NT$11,699（約 49%）。醫療已按 5% 情境納入總額，不是額外再加。</span>
         </p>
       </div>
 
@@ -1079,12 +1079,12 @@
         <ul style="color:#1f2937;font-size:15px;line-height:1.8;padding-left:20px;margin:0 0 10px;">
           <li>目前月開銷：HK$35,000（接近私人房屋住戶平均 HK$41,174）</li>
           <li>年齡 40 歲，預計 60 歲退休 → 距退休 <strong>20 年</strong></li>
-          <li>通脹率：2.5%，生活水平：100%（維持高品質）</li>
+          <li>一般通脹率：2.5%，生活水平：100%；預設占比，住屋 3%、醫療 5%</li>
         </ul>
         <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">
-          通脹倍數 ＝（1.025）<sup>20</sup> ≈ 1.6386<br/>
-          退休月開銷 ≈ 35,000 × 1.00 × 1.6386 ≈ <strong>HK$57,351</strong><br/>
-          <span style="color:#6b7280;font-size:14px;">→ 維持今天的生活水準，20 年後每月需要超過 HK$57,000。增幅 HK$22,351（64%），全由通脹造成。</span>
+          住屋：35,000 × 30% ×（1.03）<sup>20</sup> ≈ HK$18,964；醫療：35,000 × 15% ×（1.05）<sup>20</sup> ≈ HK$13,930<br/>
+          其餘四類按 2.5% 計算，六類合計退休月開銷 ≈ <strong>HK$64,437</strong><br/>
+          <span style="color:#6b7280;font-size:14px;">→ 在此六類情境下，退休時每月約 HK$64,437，比今天經生活水平調整後的 HK$35,000 多約 HK$29,437（約 84%）。</span>
         </p>
       </div>
     </div>
@@ -1113,17 +1113,17 @@
 
       <div style="margin-bottom:16px;">
         <h4 style="font-size:16px;font-weight:700;color:#074d36;margin:0 0 6px;">❌ 誤區二：忽略醫療通脹高於一般通脹</h4>
-        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">全球醫療成本年增率普遍高於整體 CPI 2–3 個百分點。如果整體通脹 1.5%，醫療可能是 3.5%–5%。以 5% 計算，20 年後醫療開支變為今天的 2.65 倍，而非一般開支的 1.35 倍。退休後醫療開支通常隨年齡上升，這個差距會被放大。</p>
+        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">本工具以 5% 作醫療壓力情境，而非官方預測。以 5% 計算，20 年後金額約為今天的 2.65 倍；若一般開支只按 1.5% 情境，則約為 1.35 倍。這個對比用來測試假設差異，不代表每個人的醫療支出都會按固定比例上升。</p>
       </div>
 
       <div style="margin-bottom:16px;">
         <h4 style="font-size:16px;font-weight:700;color:#074d36;margin:0 0 6px;">❌ 誤區三：所有類別用同一個通脹率</h4>
-        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">不同開支的通脹率差異很大。以香港為例，2025–2026 年數據顯示：住屋租金 +1.0%–2.8%、醫療服務 +1.4%–2.4%、交通 +1.2%–2.0%。長期而言差異更顯著。全部用同一個數字，會導致部分類別高估、部分低估。</p>
+        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">不同開支的按年變幅可以不同，因此本工具把住屋、醫療與一般類別分開。固定 3% 住屋及 5% 醫療只是可核對公式的壓力假設，不是官方分類預測；全部用同一個數字或把情境當成預測，都可能造成誤判。</p>
       </div>
 
       <div style="margin-bottom:16px;">
         <h4 style="font-size:16px;font-weight:700;color:#074d36;margin:0 0 6px;">❌ 誤區四：退休後開支一定下降</h4>
-        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">很多人假設退休後「少花很多」。事實是：通勤、午餐等開支確實減少，但醫療開支隨年齡大幅上升、休閒旅遊可能增加。更重要的是，75 歲以後的長期照護費用——以社署 2026 年 4 月起生效的院舍券面值計，護理安老宿位每月 HK$17,015、護理院宿位每月 HK$21,982，而這已是政府補貼後的價格，私營院舍自費通常更高。這一筆在大多數人的退休預算裡被嚴重低估。</p>
+        <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">很多人假設退休後「少花很多」。事實是：通勤、午餐等開支確實減少，但醫療開支隨年齡大幅上升、休閒旅遊可能增加。更重要的是，75 歲以後的長期照護費用——以社署 2026 年 4 月起生效的院舍券面值為例，護理安老宿位每月 HK$17,015、護理院宿位每月 HK$21,982；面值不是每位使用者的實際自付額，共同付款須按入息、宿位及院舍安排核定。私營院舍或不在計劃內的服務亦須另行詢價，不能用單一面值概括。</p>
       </div>
 
       <div>
@@ -1135,7 +1135,7 @@
     <!-- 6. 頁尾更新資訊 -->
     <div style="border-top:1px solid #e5e7eb;padding-top:20px;margin-top:8px;">
       <p style="color:#6b7280;font-size:13px;line-height:1.7;margin:0;">
-        <strong>最後更新日期</strong>：2026 年 10 月 28 日<br/>
+        <strong>最後更新日期</strong>：2026 年 12 月 24 日<br/>
         <strong>數據版本</strong>：v2.0<br/>
         <strong>主要數據來源</strong>：<br/>
          香港：政府統計處 2024/25 年住戶開支統計調查（2026 年 6 月發表）、消費物價指數（2025 年全年 +1.4%）、IMF 2026 年第四條磋商報告（2026 年 5 月）<br/>
@@ -1151,7 +1151,7 @@
 <!-- Footer -->
 <!-- SEO FAQ 內容區塊 -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"退休每個月生活費大概要多少？","acceptedAnswer":{"@type":"Answer","text":"先給範圍：香港基線是每月 HK$20,000，住新界可以低到 9,000–15,000，港島核心區要 18,000–28,000；台灣雙北單人約 NT$26,000、中南部約 NT$22,500（自有住宅、無房貸前提）。但這是平均值，實際開銷取決於住哪裡、有沒有自己的樓、生活型態。把開銷拆成住屋、飲食、交通、醫療、休閒和其他六大類逐項估，再透過計算機按通脹推算到退休年齡，會得到真實很多的數字。"}},{"@type":"Question","name":"為什麼退休生活費要按通脹計算？","acceptedAnswer":{"@type":"Answer","text":"因為物價每年都在上漲。以每年3%通脹計算，今天每月2萬元的開銷，20年後需要約36,000元才維持同樣生活水準。退休生活可能長達20到30年，不把通脹算進去，準備的本金很容易在退休後期不夠用。"}},{"@type":"Question","name":"退休生活費包含哪些類別？","acceptedAnswer":{"@type":"Answer","text":"這部計算機把開銷分成住屋、飲食、交通、醫療、休閒和其他六大類，每一類都可以單獨調整金額和年增率。醫療與長照開支通常會隨年齡階梯式上升，建議另外預留一筆準備，不要只按平均通脹估算。"}},{"@type":"Question","name":"什麼是所得替代率？要多少才夠？","acceptedAnswer":{"@type":"Answer","text":"所得替代率就是退休後每月收入占退休前月薪的比例。一般建議維持在60%到70%，才能大致維持退休前的生活品質。你可以先用這部計算機估出每月開銷，再用退休缺口計算機推算需要準備的總本金。"}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"退休每個月生活費大概要多少？","acceptedAnswer":{"@type":"Answer","text":"先給範圍：香港基線是每月 HK$20,000 ，住新界可以低到 9,000–15,000，港島核心區要 18,000–28,000；台灣雙北單人約 NT$26,000 、中南部約 NT$22,500（自有住宅、無房貸前提）。但這些是編輯情境，不是統計平均值，你的實際開銷取決於住哪裡、有沒有自己的樓、生活型態。與其憑感覺抓一個數字，不如把開銷拆成 住屋、飲食、交通、醫療、休閒和其他 六大類逐項估，再透過計算機按通脹推算到退休年齡，會得到真實很多的數字。"}},{"@type":"Question","name":"為什麼退休生活費要按通脹計算？","acceptedAnswer":{"@type":"Answer","text":"因為物價每年都在上漲。以每年 3% 通脹計算，今天每月 2 萬元的開銷，20 年後需要約 36,000 元 才維持同樣生活水準。退休生活可能長達 20 到 30 年，不把通脹算進去，準備的本金很容易在退休後期不夠用。通脹的蠶食機制可參考 通脹如何吃掉你的退休金 。"}},{"@type":"Question","name":"退休生活費包含哪些類別？","acceptedAnswer":{"@type":"Answer","text":"這部計算機把開銷分成 住屋、飲食、交通、醫療、休閒和其他 六大類，每一類都可以單獨調整占比；各類金額由總開支乘占比得出。一般通脹滑塊適用於飲食、交通、休閒和其他，住屋固定採 3%、醫療固定採 5% 的情境年增率，這兩個覆蓋值不可在表單單獨調整。其中醫療與長照開支通常會隨年齡階梯式上升，建議另外預留一筆準備，不要只按平均通脹估算。"}},{"@type":"Question","name":"什麼是所得替代率？要多少才夠？","acceptedAnswer":{"@type":"Answer","text":"所得替代率是 退休後收入占退休前收入的比例 ，但必須先說明分子、分母及稅前稅後口徑。沒有一個百分比能保證所有人維持原有生活；應同時檢視實際開支、給付年期、通脹與醫療照護需要。本工具只估開支，不判定替代率是否足夠。你可以再用 退休計算機 做收支情境。"}}]}
 </script>
 <section style="max-width:1200px;margin:0 auto;padding:56px 24px 8px;">
   <div style="background:#fafaf7;border:1px solid #e5e7eb;border-radius:16px;padding:40px;">
@@ -1159,7 +1159,7 @@
     <p style="color:#4b5563;font-size:16px;line-height:1.8;margin:0 0 28px;">通脹之下，退休每個月到底要花多少錢？這是退休規劃的第一道題。以下整理最常見的疑問，幫你搞懂退休生活費怎麼估，再用上面的計算機輸入自己的數字試算。</p>
     <div style="margin-bottom:24px;">
       <h3 style="font-size:18px;font-weight:700;color:#047857;margin:0 0 8px;">退休每個月生活費大概要多少？</h3>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">先給範圍：香港基線是每月 <strong>HK$20,000</strong>，住新界可以低到 9,000–15,000，港島核心區要 18,000–28,000；台灣雙北單人約 <strong>NT$26,000</strong>、中南部約 NT$22,500（自有住宅、無房貸前提）。但這是平均值，你的實際開銷取決於住哪裡、有沒有自己的樓、生活型態。與其憑感覺抓一個數字，不如把開銷拆成<strong>住屋、飲食、交通、醫療、休閒和其他</strong>六大類逐項估，再透過計算機按通脹推算到退休年齡，會得到真實很多的數字。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">先給範圍：香港基線是每月 <strong>HK$20,000</strong>，住新界可以低到 9,000–15,000，港島核心區要 18,000–28,000；台灣雙北單人約 <strong>NT$26,000</strong>、中南部約 NT$22,500（自有住宅、無房貸前提）。但這些是編輯情境，不是統計平均值，你的實際開銷取決於住哪裡、有沒有自己的樓、生活型態。與其憑感覺抓一個數字，不如把開銷拆成<strong>住屋、飲食、交通、醫療、休閒和其他</strong>六大類逐項估，再透過計算機按通脹推算到退休年齡，會得到真實很多的數字。</p>
     </div>
     <div style="margin-bottom:24px;">
       <h3 style="font-size:18px;font-weight:700;color:#047857;margin:0 0 8px;">為什麼退休生活費要按通脹計算？</h3>
@@ -1167,11 +1167,11 @@
     </div>
     <div style="margin-bottom:24px;">
       <h3 style="font-size:18px;font-weight:700;color:#047857;margin:0 0 8px;">退休生活費包含哪些類別？</h3>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">這部計算機把開銷分成<strong>住屋、飲食、交通、醫療、休閒和其他</strong>六大類，每一類都可以單獨調整金額和年增率。其中醫療與長照開支通常會隨年齡階梯式上升，建議另外預留一筆準備，不要只按平均通脹估算。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">這部計算機把開銷分成<strong>住屋、飲食、交通、醫療、休閒和其他</strong>六大類，每一類都可以單獨調整占比；各類金額由總開支乘占比得出。一般通脹滑塊適用於飲食、交通、休閒和其他，住屋固定採 3%、醫療固定採 5% 的情境年增率，這兩個覆蓋值不可在表單單獨調整。其中醫療與長照開支通常會隨年齡階梯式上升，建議另外預留一筆準備，不要只按平均通脹估算。</p>
     </div>
     <div>
       <h3 style="font-size:18px;font-weight:700;color:#047857;margin:0 0 8px;">什麼是所得替代率？要多少才夠？</h3>
-      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">所得替代率就是<strong>退休後每月收入占退休前月薪的比例</strong>。一般建議維持在 60% 到 70%，才能大致維持退休前的生活品質。你可以先用這部計算機估出每月開銷，再用 <a href="/retirement-gap.html" style="color:#047857;text-decoration:underline;">退休計算機</a> 推算需要準備的總本金。</p>
+      <p style="color:#1f2937;font-size:15px;line-height:1.8;margin:0;">所得替代率是<strong>退休後收入占退休前收入的比例</strong>，但必須先說明分子、分母及稅前稅後口徑。沒有一個百分比能保證所有人維持原有生活；應同時檢視實際開支、給付年期、通脹與醫療照護需要。本工具只估開支，不判定替代率是否足夠。你可以再用 <a href="/retirement-gap.html" style="color:#047857;text-decoration:underline;">退休計算機</a> 做收支情境。</p>
     </div>
   </div>
 </section>
@@ -1359,7 +1359,8 @@
   // 货币格式化
   function fmt(n) {
     const cur = region === 'hk' ? 'HK$' : 'NT$';
-    return cur + Math.round(Math.max(0, n)).toLocaleString('en-US');
+    const rounded = Math.round(Number.isFinite(n) ? n : 0);
+    return (rounded < 0 ? '-' : '') + cur + Math.abs(rounded).toLocaleString('en-US');
   }
   function curSymbol() { return region === 'hk' ? 'HK$' : 'NT$'; }
 
@@ -1387,7 +1388,7 @@
       const ratio = userRatios[cat.key] !== undefined ? userRatios[cat.key] : cat.defaultRatio;
       const catInflation = cat.inflationOverride !== null ? cat.inflationOverride : inflationRate;
       const amount = currentExpense * ratio * lifestyleFactor * Math.pow(1 + catInflation, yearsToRetire);
-      return { ...cat, amount };
+      return { ...cat, amount, ratio, catInflation };
     });
 
     // 第二步：主结果 = 各类别明细之和（口径一致，避免主结果与饼图对不上）
@@ -1404,8 +1405,11 @@
     document.getElementById('cRetCur').textContent = curSymbol();
     document.getElementById('cRet').textContent = Math.round(retirementMonthlyExpense).toLocaleString('en-US');
     const diff = retirementMonthlyExpense - currentAdjusted;
-    document.getElementById('cDiff').textContent = fmt(diff);
-    document.getElementById('cDiffPct').textContent = currentAdjusted > 0 ? ((diff / currentAdjusted) * 100).toFixed(0) + '%' : '0%';
+    document.getElementById('cDiffLabel').textContent = diff > 0 ? '每月增加' : (diff < 0 ? '每月減少' : '每月差額');
+    document.getElementById('cDiff').textContent = fmt(Math.abs(diff));
+    const diffPct = currentAdjusted > 0 ? Math.abs(diff / currentAdjusted) * 100 : 0;
+    document.getElementById('cDiffPct').textContent = diffPct.toFixed(0) + '%';
+    document.getElementById('cDiffPctLabel').textContent = diff > 0 ? '增幅' : (diff < 0 ? '減幅' : '差異');
 
     // 饼图（conic-gradient）— 防止 total=0 時除零
     const total = categoryResults.reduce((s, c) => s + c.amount, 0);
@@ -1434,7 +1438,8 @@
     const maxVal = retirementMonthlyExpense;
     for (let i = 0; i <= steps; i++) {
       const year = (yearsToRetire / steps) * i;
-      const val = currentAdjusted * Math.pow(1 + inflationRate, year);
+      const val = categoryResults.reduce((sum, cat) =>
+        sum + currentExpense * cat.ratio * lifestyleFactor * Math.pow(1 + cat.catInflation, year), 0);
       const heightPct = maxVal > 0 ? (val / maxVal) * 100 : 0;
       bars.push(`<div class="growth-bar" style="height:${esc(heightPct)}%" title="第${esc(Math.round(year))}年: ${esc(fmt(val))}"></div>`);
     }
@@ -1452,7 +1457,7 @@
     } else if (lifestyleFactor < 1) {
       note = `退休後消費降至目前的 ${Math.round(lifestyleFactor * 100)}%。把這個數字記下來，對照你的退休收入規劃。`;
     } else {
-      note = `退休後消費為目前的 ${Math.round(lifestyleFactor * 100)}%（如醫療開支增大）。把這個數字記下來，對照你的退休收入規劃。`;
+      note = `全部六類支出均調整為目前的 ${Math.round(lifestyleFactor * 100)}%。把這個數字記下來，對照你的退休收入規劃。`;
     }
     document.getElementById('rNote').textContent = note;
 
@@ -1595,7 +1600,7 @@
     </div>
     <div class="share-qr" id="shareQr">
       <img id="shareQrImg" alt="微信二維碼" />
-      <p>用微信掃��分享給好友</p>
+      <p>用微信掃碼分享給好友</p>
     </div>
   </div>
 </div>
